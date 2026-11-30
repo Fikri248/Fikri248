@@ -259,10 +259,25 @@
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Flask-eaeef2?style=flat-square&logo=flask&logoColor=24292f" />
     <img src="https://img.shields.io/badge/-Flask-161b22?style=flat-square&logo=flask&logoColor=c9d1d9" alt="Flask" />
   </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Java-eaeef2?style=flat-square&logo=openjdk&logoColor=24292f" />
+    <img src="https://img.shields.io/badge/-Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9" alt="Java" />
+  </picture>
 </p>
 
 <p>
   <sub><strong>FRONTEND</strong></sub><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-HTML5-161b22?style=flat-square&logo=html5&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-HTML5-eaeef2?style=flat-square&logo=html5&logoColor=24292f" />
+    <img src="https://img.shields.io/badge/-HTML5-161b22?style=flat-square&logo=html5&logoColor=c9d1d9" alt="HTML5" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-CSS3-eaeef2?style=flat-square&logo=css&logoColor=24292f" />
+    <img src="https://img.shields.io/badge/-CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS3" />
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-TypeScript-eaeef2?style=flat-square&logo=typescript&logoColor=24292f" />
@@ -332,6 +347,16 @@
     <img src="https://img.shields.io/badge/-Jenkins-161b22?style=flat-square&logo=jenkins&logoColor=c9d1d9" alt="Jenkins" />
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Google_Cloud-161b22?style=flat-square&logo=googlecloud&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Google_Cloud-eaeef2?style=flat-square&logo=googlecloud&logoColor=24292f" />
+    <img src="https://img.shields.io/badge/-Google_Cloud-161b22?style=flat-square&logo=googlecloud&logoColor=c9d1d9" alt="Google Cloud" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Azure-161b22?style=flat-square" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Azure-eaeef2?style=flat-square" />
+    <img src="https://img.shields.io/badge/-Azure-161b22?style=flat-square" alt="Microsoft Azure" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Vercel-eaeef2?style=flat-square&logo=vercel&logoColor=24292f" />
     <img src="https://img.shields.io/badge/-Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" alt="Vercel" />
@@ -350,6 +375,11 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Git-eaeef2?style=flat-square&logo=git&logoColor=24292f" />
     <img src="https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" alt="Git" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Figma-161b22?style=flat-square&logo=figma&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Figma-eaeef2?style=flat-square&logo=figma&logoColor=24292f" />
+    <img src="https://img.shields.io/badge/-Figma-161b22?style=flat-square&logo=figma&logoColor=c9d1d9" alt="Figma" />
   </picture>
 </p>
 

@@ -72,7 +72,7 @@
     </text>
     <text x="724" y="136">
       <tspan fill="#656d76">backend = </tspan>
-      <tspan fill="#24292f">["Laravel", "CodeIgniter", "Node.js", "Flask"]</tspan>
+      <tspan fill="#24292f">["PHP", "Laravel", "Node.js", "Java", "Python"]</tspan>
     </text>
     <text x="724" y="157">
       <tspan fill="#656d76">frontend = </tspan>
@@ -84,11 +84,11 @@
     </text>
     <text x="724" y="199">
       <tspan fill="#656d76">cloud = </tspan>
-      <tspan fill="#24292f">["Vercel", "Railway", "Aiven"]</tspan>
+      <tspan fill="#24292f">["GCP", "Azure", "Vercel", "Railway", "Aiven"]</tspan>
     </text>
     <text x="724" y="220">
       <tspan fill="#656d76">infra = </tspan>
-      <tspan fill="#24292f">["Docker", "Jenkins", "Git"]</tspan>
+      <tspan fill="#24292f">["Docker", "Jenkins", "Git", "Figma"]</tspan>
     </text>
 
     <text x="724" y="258">
