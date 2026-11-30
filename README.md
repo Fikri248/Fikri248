@@ -258,9 +258,9 @@
     <img src="https://img.shields.io/badge/-Flask-161b22?style=flat-square&logo=flask&logoColor=c9d1d9" alt="Flask" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Java-eaeef2?style=flat-square&logo=openjdk&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9" alt="Java" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/java-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/java-light.svg" />
+    <img src="./assets/badges/java-dark.svg" alt="Java" />
   </picture>
 </p>
 
