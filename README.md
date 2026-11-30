@@ -80,8 +80,6 @@
     <a href="https://moviebot-xi-black.vercel.app">moviebot ↗</a>
     &nbsp;·&nbsp;
     <a href="https://chatbot-groq-ruby.vercel.app">chatbot-groq ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Fikri248/frontend-perpus-codeigniter">perpus-frontend ↗</a>
   </sub>
 </p>
 
@@ -254,6 +252,16 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Vercel-eaeef2?style=flat-square&logo=vercel&logoColor=24292f" />
     <img src="https://img.shields.io/badge/-Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" alt="Vercel" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Railway-161b22?style=flat-square&logo=railway&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Railway-eaeef2?style=flat-square&logo=railway&logoColor=24292f" />
+    <img src="https://img.shields.io/badge/-Railway-161b22?style=flat-square&logo=railway&logoColor=c9d1d9" alt="Railway" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Aiven-161b22?style=flat-square" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Aiven-eaeef2?style=flat-square" />
+    <img src="https://img.shields.io/badge/-Aiven-161b22?style=flat-square" alt="Aiven" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" />
