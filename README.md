@@ -148,7 +148,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/timeline-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/timeline-light.svg" />
-    <img src="./assets/credentials/timeline-dark.svg" alt="Experience, Achievements, and Education — MBKM Internal IEBI Research Group, 3rd Place INSIGHT 2025, Telkom University Surabaya" width="100%" />
+    <img src="./assets/credentials/timeline-dark.svg" alt="Experience and Education — MBKM Internal IEBI Research Group, Telkom University Surabaya" width="100%" />
   </picture>
 </p>
 
@@ -193,8 +193,6 @@
     Certificates:&nbsp;
     <a href="./assets/certificates/mbkm-iebi-telkom.jpg">MBKM IEBI ↗</a>
     &nbsp;·&nbsp;
-    <a href="./assets/certificates/insight-2025-3rd-place.png">INSIGHT 2025 ↗</a>
-    &nbsp;·&nbsp;
     <a href="./assets/certificates/ms-ai900.png">AI-900 ↗</a>
     &nbsp;·&nbsp;
     <a href="./assets/certificates/gcp-genai-studio.png">GCP GenAI ↗</a>
@@ -206,21 +204,33 @@
 </p>
 
 <details>
-<summary><strong>Additional coursework</strong> &nbsp;·&nbsp; DQLab &amp; Intellipaat (16 modules)</summary>
+<summary><strong>Additional coursework</strong> &nbsp;·&nbsp; DQLab &amp; Intellipaat (20 modules)</summary>
 <br/>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-dqlab-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-dqlab-light.svg" />
-    <img src="./assets/credentials/course-dqlab-dark.svg" alt="DQLab — SQL and Python for Data Professional" width="100%" />
-  </picture>
+  <a href="./assets/certificates/dqlab-certificates.jpg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-dqlab-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-dqlab-light.svg" />
+      <img src="./assets/credentials/course-dqlab-dark.svg" alt="DQLab — SQL and Python for Data Professional" width="100%" />
+    </picture>
+  </a>
   <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-intellipaat-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-intellipaat-light.svg" />
-    <img src="./assets/credentials/course-intellipaat-dark.svg" alt="Intellipaat Academy — DevOps and AI Courses" width="100%" />
-  </picture>
+  <a href="./assets/certificates/intellipaat-devops.png">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-intellipaat-devops-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-intellipaat-devops-light.svg" />
+      <img src="./assets/credentials/course-intellipaat-devops-dark.svg" alt="Intellipaat Academy — DevOps Course Certification" width="100%" />
+    </picture>
+  </a>
+  <br/>
+  <a href="./assets/certificates/intellipaat-ai.png">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-intellipaat-ai-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-intellipaat-ai-light.svg" />
+      <img src="./assets/credentials/course-intellipaat-ai-dark.svg" alt="Intellipaat Academy — Artificial Intelligence Course" width="100%" />
+    </picture>
+  </a>
 </p>
 
 </details>
