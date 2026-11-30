@@ -142,6 +142,68 @@
 
 </details>
 
+### Experience & Credentials
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/timeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/timeline-light.svg" />
+    <img src="./assets/credentials/timeline-dark.svg" alt="Experience, Achievements, and Education — MBKM Internal IEBI Research Group, 3rd Place INSIGHT 2025, Telkom University Surabaya" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/91208167-023c-4374-b2c2-a9adf52982ae">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ibm-genai-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ibm-genai-light.svg" />
+      <img src="./assets/credentials/cert-ibm-genai-dark.svg" alt="IBM SkillsBuild — Generative AI in Action (Credly Verified)" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/a0d53d5b-833b-44a8-a983-a7cd9177d371">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ibm-web-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ibm-web-light.svg" />
+      <img src="./assets/credentials/cert-ibm-web-dark.svg" alt="IBM SkillsBuild — Web Development Fundamentals (Credly Verified)" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ms-ai900-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ms-ai900-light.svg" />
+    <img src="./assets/credentials/cert-ms-ai900-dark.svg" alt="Microsoft and KOMDIGI elevAIte — Azure AI Fundamentals AI-900 Preparation Course" width="49%" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-gcp-genai-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-gcp-genai-light.svg" />
+    <img src="./assets/credentials/cert-gcp-genai-dark.svg" alt="Google Cloud and Simplilearn SkillUp — Introduction to Generative AI Studio" width="49%" />
+  </picture>
+</p>
+
+<details>
+<summary><strong>Additional coursework</strong> &nbsp;·&nbsp; DQLab &amp; Intellipaat (16 modules)</summary>
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-dqlab-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-dqlab-light.svg" />
+    <img src="./assets/credentials/course-dqlab-dark.svg" alt="DQLab — SQL and Python for Data Professional" width="100%" />
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/course-intellipaat-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/course-intellipaat-light.svg" />
+    <img src="./assets/credentials/course-intellipaat-dark.svg" alt="Intellipaat Academy — DevOps and AI Courses" width="100%" />
+  </picture>
+</p>
+
+</details>
+
 ### Stack
 
 <p>
@@ -303,3 +365,21 @@
 </picture>
 
 </div>
+
+---
+
+<p align="center">
+  <sub>
+    Open for collaboration · Remote / Hybrid / Onsite · Surabaya, Indonesia
+    <br/>
+    <a href="mailto:fikriisfahani12@gmail.com">Email</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Fikri248">GitHub</a>
+    <!--
+    &nbsp;·&nbsp;
+    <a href="https://linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://your-portfolio.vercel.app">Portfolio</a>
+    -->
+  </sub>
+</p>
