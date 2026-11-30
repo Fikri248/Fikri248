@@ -4,18 +4,6 @@
   <img src="./assets/banner-dark.svg" alt="Mohamad Fikri - Full-Stack Web and AI Bot Developer" width="100%" />
 </picture>
 
-<p align="right">
-  <a href="https://github.com/Fikri248?tab=repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:fikriisfahani12@gmail.com">Email</a>
-  <!--
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://your-portfolio.vercel.app">Portfolio</a>
-  -->
-</p>
-
 ### Selected Projects
 
 <p align="center">
