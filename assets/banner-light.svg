@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-label="Mohamad Fikri - Full-Stack Web and AI Bot Developer">
+  <!-- Card A: Identity (Top-Left Bento) -->
+  <rect x="1" y="1" width="688" height="214" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+
+  <text x="32" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">~/Fikri248</text>
+  <circle cx="536" cy="34" r="3.5" fill="#059669"/>
+  <text x="548" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#57606a">Indonesia · UTC+7</text>
+
+  <text x="32" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#0f172a">Mohamad Fikri</text>
+  <text x="32" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#57606a">Full-Stack Web &amp; AI Bot Developer</text>
+
+  <line x1="32" y1="158" x2="657" y2="158" stroke="#d8dee4" stroke-width="1"/>
+
+  <text x="32" y="188" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#24292f">PHP · Laravel · CodeIgniter · TypeScript · Python · Groq · Docker</text>
+
+  <!-- Card B: Core Focus (Bottom-Left Bento) -->
+  <rect x="1" y="227" width="444" height="144" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="24" y="254" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#656d76">FOCUS</text>
+
+  <text x="24" y="286" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Web Systems</text>
+  <text x="421" y="286" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#57606a">Laravel · CodeIgniter · REST</text>
+  <line x1="24" y1="298" x2="421" y2="298" stroke="#e5e9ee" stroke-width="1"/>
+
+  <text x="24" y="319" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">AI &amp; Bots</text>
+  <text x="421" y="319" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#57606a">Groq LLM · WhatsApp · Web UI</text>
+  <line x1="24" y1="331" x2="421" y2="331" stroke="#e5e9ee" stroke-width="1"/>
+
+  <text x="24" y="352" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Python &amp; Ops</text>
+  <text x="421" y="352" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#57606a">Flask · Streamlit · Docker · CI</text>
+
+  <!-- Card C: Index (Bottom-Middle Bento) -->
+  <rect x="457" y="227" width="232" height="144" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="480" y="254" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#656d76">INDEX</text>
+
+  <text x="480" y="286" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">Repositories</text>
+  <text x="666" y="286" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#0f172a">50</text>
+  <line x1="480" y1="298" x2="666" y2="298" stroke="#e5e9ee" stroke-width="1"/>
+
+  <text x="480" y="319" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">Live apps</text>
+  <text x="666" y="319" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#0f172a">06</text>
+  <line x1="480" y1="331" x2="666" y2="331" stroke="#e5e9ee" stroke-width="1"/>
+
+  <text x="480" y="352" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">Active since</text>
+  <text x="666" y="352" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#0f172a">2023</text>
+
+  <!-- Card D: Terminal Pane (Right Full-Height Bento) -->
+  <rect x="701" y="1" width="498" height="370" rx="14" fill="#ffffff"/>
+  <path d="M 715 1 H 1185 Q 1199 1 1199 15 V 39 H 701 V 15 Q 701 1 715 1 Z" fill="#f6f8fa"/>
+  <line x1="701" y1="39" x2="1199" y2="39" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="701" y="1" width="498" height="370" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Minimal Tmux/Shell Header -->
+  <circle cx="723" cy="20" r="3.5" fill="#059669"/>
+  <text x="736" y="24" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1f2328">zsh</text>
+  <text x="768" y="24" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#656d76">~/Fikri248</text>
+  <text x="1176" y="24" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656d76">profile.toml</text>
+
+  <!-- Terminal Body -->
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <text x="724" y="70">
+      <tspan fill="#059669" font-weight="700">$</tspan>
+      <tspan fill="#0f172a"> cat profile.toml</tspan>
+    </text>
+
+    <text x="724" y="102">
+      <tspan fill="#656d76">name     = </tspan>
+      <tspan fill="#0f172a">"Mohamad Fikri"</tspan>
+    </text>
+    <text x="724" y="126">
+      <tspan fill="#656d76">handle   = </tspan>
+      <tspan fill="#0f172a">"@Fikri248"</tspan>
+    </text>
+    <text x="724" y="150">
+      <tspan fill="#656d76">backend  = </tspan>
+      <tspan fill="#24292f">["Laravel", "CodeIgniter", "Flask"]</tspan>
+    </text>
+    <text x="724" y="174">
+      <tspan fill="#656d76">frontend = </tspan>
+      <tspan fill="#24292f">["TypeScript", "React", "Vite"]</tspan>
+    </text>
+    <text x="724" y="198">
+      <tspan fill="#656d76">ai       = </tspan>
+      <tspan fill="#24292f">["Groq API", "WhatsApp Bot"]</tspan>
+    </text>
+    <text x="724" y="222">
+      <tspan fill="#656d76">infra    = </tspan>
+      <tspan fill="#24292f">["Docker", "Jenkins", "Vercel"]</tspan>
+    </text>
+
+    <text x="724" y="262">
+      <tspan fill="#059669" font-weight="700">$</tspan>
+      <tspan fill="#0f172a"> git status -sb</tspan>
+    </text>
+    <text x="724" y="286" fill="#656d76">## main...origin/main</text>
+    <text x="724" y="310">
+      <tspan fill="#059669"> M</tspan><tspan fill="#57606a"> web-apps/</tspan>
+      <tspan fill="#059669">  M</tspan><tspan fill="#57606a"> ai-bots/</tspan>
+      <tspan fill="#059669">  M</tspan><tspan fill="#57606a"> rest-apis/</tspan>
+    </text>
+
+    <text x="724" y="346" fill="#059669" font-weight="700">$</text>
+    <rect x="739" y="334" width="7.5" height="14" rx="1" fill="#0f172a">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
