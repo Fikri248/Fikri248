@@ -134,9 +134,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/timeline-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/timeline-light.svg" />
-    <img src="./assets/credentials/timeline-dark.svg" alt="Experience and Education — MBKM Internal IEBI Research Group, Telkom University Surabaya" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/experience-light.svg" />
+    <img src="./assets/credentials/experience-dark.svg" alt="Experience and Education — MBKM Internal IEBI Research Group, Telkom University Surabaya" width="100%" />
   </picture>
 </p>
 
