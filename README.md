@@ -171,17 +171,38 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ms-ai900-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ms-ai900-light.svg" />
-    <img src="./assets/credentials/cert-ms-ai900-dark.svg" alt="Microsoft and KOMDIGI elevAIte — Azure AI Fundamentals AI-900 Preparation Course" width="49%" />
-  </picture>
+  <a href="./assets/certificates/ms-ai900.png">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ms-ai900-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ms-ai900-light.svg" />
+      <img src="./assets/credentials/cert-ms-ai900-dark.svg" alt="Microsoft and KOMDIGI elevAIte — Azure AI Fundamentals AI-900 Preparation Course" width="49%" />
+    </picture>
+  </a>
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-gcp-genai-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-gcp-genai-light.svg" />
-    <img src="./assets/credentials/cert-gcp-genai-dark.svg" alt="Google Cloud and Simplilearn SkillUp — Introduction to Generative AI Studio" width="49%" />
-  </picture>
+  <a href="./assets/certificates/gcp-genai-studio.png">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-gcp-genai-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-gcp-genai-light.svg" />
+      <img src="./assets/credentials/cert-gcp-genai-dark.svg" alt="Google Cloud and Simplilearn SkillUp — Introduction to Generative AI Studio" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="right">
+  <sub>
+    Certificates:&nbsp;
+    <a href="./assets/certificates/mbkm-iebi-telkom.jpg">MBKM IEBI ↗</a>
+    &nbsp;·&nbsp;
+    <a href="./assets/certificates/insight-2025-3rd-place.png">INSIGHT 2025 ↗</a>
+    &nbsp;·&nbsp;
+    <a href="./assets/certificates/ms-ai900.png">AI-900 ↗</a>
+    &nbsp;·&nbsp;
+    <a href="./assets/certificates/gcp-genai-studio.png">GCP GenAI ↗</a>
+    &nbsp;·&nbsp;
+    <a href="./assets/certificates/ibm-genai-in-action.png">IBM GenAI ↗</a>
+    &nbsp;·&nbsp;
+    <a href="./assets/certificates/ibm-web-dev-fundamentals.png">IBM Web Dev ↗</a>
+  </sub>
 </p>
 
 <details>
