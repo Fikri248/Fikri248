@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="tambak-pro">
-  <rect x="1" y="1" width="1198" height="54" rx="12" fill="#11151c" stroke="#21262d" stroke-width="1"/>
-  <text x="24" y="33" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6e7681">01</text>
-  <text x="60" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">tambak-pro</text>
-  <text x="228" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Laravel web application with Vite asset pipeline</text>
-  <text x="1084" y="33" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9">Laravel · PHP · Vite</text>
-  <rect x="1104" y="16" width="72" height="24" rx="12" fill="#0a0d12" stroke="#21262d" stroke-width="1"/>
-  <text x="1140" y="32" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">REPO ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 58" width="860" height="58" role="img" aria-label="tambak-pro">
+  <rect x="1" y="1" width="858" height="56" rx="11" fill="#11151c" stroke="#21262d" stroke-width="1"/>
+  <text x="22" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6e7681">01</text>
+  <text x="52" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">tambak-pro</text>
+  <text x="206" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Laravel web application with Vite asset pipeline</text>
+  <text x="758" y="34" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c9d1d9">Laravel · PHP · Vite</text>
+  <rect x="772" y="17" width="70" height="24" rx="12" fill="#0a0d12" stroke="#21262d" stroke-width="1"/>
+  <text x="807" y="33" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">REPO ↗&#xFE0E;</text>
 </svg>
