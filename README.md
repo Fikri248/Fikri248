@@ -359,8 +359,7 @@
 
 ### Activity
 
-<div align="center">
-
+<p align="center">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity/overview-mobile-dark.svg" />
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity/overview-mobile-light.svg" />
@@ -368,9 +367,9 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity/overview-light.svg" />
   <img src="./assets/activity/overview-dark.svg" alt="GitHub Stats and Top Languages — public repos, active days in the trailing 365 UTC days, detected languages, and repository code shares" width="860" />
 </picture>
+</p>
 
-<br/><br/>
-
+<p align="center">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity/streak-mobile-dark.svg" />
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity/streak-mobile-light.svg" />
@@ -378,19 +377,17 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity/streak-light.svg" />
   <img src="./assets/activity/streak-dark.svg" alt="Contribution Pulse — contributions, current streak, and longest streak within the trailing 365 UTC days" width="860" />
 </picture>
+</p>
 
-<br/><br/>
-
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/contribution-terminal-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer/contribution-terminal-light.svg" />
   <img src="./assets/footer/contribution-terminal-dark.svg" alt="Contribution trail — emerald–teal snake moving through the GitHub contribution calendar" width="860" />
 </picture>
+</p>
 
-</div>
-
-<div align="center">
-
+<p align="center">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/footer/contact-mobile-dark.svg" />
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/footer/contact-mobile-light.svg" />
@@ -398,7 +395,9 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer/contact-light.svg" />
   <img src="./assets/footer/contact-dark.svg" alt="Open for collaboration. Have something in mind? Let's build it together. Surabaya, Indonesia — Remote / Hybrid / Onsite" width="860" />
 </picture>
+</p>
 
+<p align="center">
 <a href="mailto:fikriisfahani12@gmail.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/email-dark.svg" />
@@ -413,5 +412,4 @@
     <img src="./assets/footer/github-dark.svg" alt="Explore GitHub" width="210" />
   </picture>
 </a>
-
-</div>
+</p>
