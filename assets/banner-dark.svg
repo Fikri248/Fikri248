@@ -1,113 +1,988 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 396" width="860" height="396" role="img" aria-label="Mohamad Fikri - Full-Stack Web and AI Bot Developer">
-  <!-- Card A: Identity (Top-Left Bento) -->
-  <rect x="1" y="1" width="424" height="182" rx="12" fill="#11151c" stroke="#21262d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" role="img" aria-labelledby="title desc">
+<title id="title">Mohamad Fikri — Matrix Glass Terminal</title>
+<desc id="desc">Full-Stack Web and AI Bot Developer. Frosted panels over a subtle Matrix background, emerald and teal light, and a bold offset-shadow footer. Surabaya, Indonesia.</desc>
+<defs>
+  <radialGradient id="halo"><stop stop-color="#34d399" stop-opacity="0.32"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+  <radialGradient id="teal"><stop stop-color="#14b8a6" stop-opacity="0.22"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x2="0.8" y2="1"><stop stop-color="#132822" stop-opacity="0.94"/><stop offset="1" stop-color="#132822" stop-opacity="0.74"/></linearGradient>
+  <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#34d399" stop-opacity="0.7"/><stop offset="0.45" stop-color="#42665d" stop-opacity="0.35"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0.6"/></linearGradient>
+  <clipPath id="canvas"><rect x="1" y="1" width="858" height="428" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#canvas)">
+<rect width="860" height="430" fill="#080f12"/>
+<ellipse cx="390" cy="135" rx="365" ry="260" fill="url(#halo)"/>
+<ellipse cx="820" cy="340" rx="390" ry="260" fill="url(#teal)"/>
 
-  <text x="22" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6e7681">~/Fikri248</text>
-  <circle cx="286" cy="28" r="3" fill="#34d399"/>
-  <text x="404" y="32" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">Indonesia · UTC+7</text>
+<text x="15" y="11" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="15" y="27" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="15" y="43" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="15" y="59" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="15" y="75" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="15" y="91" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="15" y="107" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="15" y="123" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="15" y="139" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="15" y="155" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="15" y="171" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="15" y="187" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="15" y="203" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="15" y="219" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="15" y="235" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="15" y="251" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="15" y="267" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="15" y="283" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="15" y="299" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="15" y="315" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="15" y="331" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="15" y="347" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="15" y="363" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="15" y="379" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="15" y="395" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="15" y="411" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="15" y="427" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="15" y="443" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="15" y="459" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="42" y="11" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="42" y="27" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="42" y="43" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="42" y="59" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="42" y="75" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="42" y="91" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="42" y="107" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="42" y="123" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="42" y="139" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="42" y="155" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="42" y="171" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="42" y="187" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="42" y="203" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="42" y="219" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="42" y="235" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="42" y="251" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="42" y="267" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="42" y="283" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="42" y="299" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="42" y="315" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="42" y="331" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="42" y="347" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="42" y="363" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="42" y="379" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="42" y="395" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="42" y="411" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="42" y="427" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="42" y="443" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="42" y="459" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="69" y="-9" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="69" y="7" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="69" y="23" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="69" y="39" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="69" y="55" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="69" y="71" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="69" y="87" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="69" y="103" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="69" y="119" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="69" y="135" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="69" y="151" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="69" y="167" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="69" y="183" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="69" y="199" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="69" y="215" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="69" y="231" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="69" y="247" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="69" y="263" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="69" y="279" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="69" y="295" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="69" y="311" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="69" y="327" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="69" y="343" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="69" y="359" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="69" y="375" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="69" y="391" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="69" y="407" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="69" y="423" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="69" y="439" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="96" y="-6" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="96" y="10" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="96" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="96" y="42" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="96" y="58" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="96" y="74" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="96" y="90" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="96" y="106" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="96" y="122" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="96" y="138" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="96" y="154" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="96" y="170" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="96" y="186" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="96" y="202" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="96" y="218" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="96" y="234" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="96" y="250" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="96" y="266" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="96" y="282" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="96" y="298" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="96" y="314" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="96" y="330" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="96" y="346" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="96" y="362" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="96" y="378" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="96" y="394" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="96" y="410" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="96" y="426" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="96" y="442" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="123" y="2" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="123" y="18" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="123" y="34" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="123" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="123" y="66" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="123" y="82" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="123" y="98" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="123" y="114" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="123" y="130" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="123" y="146" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="123" y="162" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="123" y="178" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="123" y="194" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="123" y="210" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="123" y="226" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="123" y="242" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="123" y="258" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="123" y="274" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="123" y="290" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="123" y="306" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="123" y="322" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="123" y="338" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="123" y="354" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="123" y="370" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="123" y="386" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="123" y="402" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="123" y="418" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="123" y="434" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="123" y="450" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="150" y="3" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="150" y="19" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="150" y="35" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="150" y="51" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="150" y="67" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="150" y="83" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="150" y="99" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="150" y="115" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="150" y="131" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="150" y="147" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="150" y="163" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="150" y="179" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="150" y="195" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="150" y="211" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="150" y="227" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="150" y="243" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="150" y="259" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="150" y="275" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="150" y="291" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="150" y="307" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="150" y="323" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="150" y="339" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="150" y="355" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="150" y="371" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="150" y="387" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="150" y="403" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="150" y="419" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="150" y="435" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="150" y="451" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="177" y="10" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="177" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="177" y="42" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="177" y="58" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="177" y="74" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="177" y="90" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="177" y="106" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="177" y="122" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="177" y="138" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="177" y="154" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="177" y="170" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="177" y="186" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="177" y="202" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="177" y="218" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="177" y="234" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="177" y="250" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="177" y="266" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="177" y="282" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="177" y="298" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="177" y="314" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="177" y="330" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="177" y="346" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="177" y="362" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="177" y="378" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="177" y="394" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="177" y="410" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="177" y="426" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="177" y="442" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="177" y="458" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="204" y="2" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="204" y="18" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="204" y="34" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="204" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="204" y="66" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="204" y="82" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="204" y="98" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="204" y="114" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="204" y="130" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="204" y="146" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="204" y="162" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="204" y="178" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="204" y="194" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="204" y="210" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="204" y="226" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="204" y="242" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="204" y="258" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="204" y="274" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="204" y="290" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="204" y="306" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="204" y="322" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="204" y="338" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="204" y="354" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="204" y="370" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="204" y="386" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="204" y="402" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="204" y="418" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="204" y="434" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="204" y="450" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="231" y="3" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="231" y="19" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="231" y="35" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="231" y="51" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="231" y="67" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="231" y="83" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="231" y="99" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="231" y="115" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="231" y="131" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="231" y="147" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="231" y="163" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="231" y="179" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="231" y="195" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="231" y="211" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="231" y="227" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="231" y="243" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="231" y="259" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="231" y="275" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="231" y="291" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="231" y="307" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="231" y="323" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="231" y="339" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="231" y="355" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="231" y="371" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="231" y="387" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="231" y="403" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="231" y="419" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="231" y="435" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="231" y="451" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="258" y="-2" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="258" y="14" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="258" y="30" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="258" y="46" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="258" y="62" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="258" y="78" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="258" y="94" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="258" y="110" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="258" y="126" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="258" y="142" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="258" y="158" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="258" y="174" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="258" y="190" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="258" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="258" y="222" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="258" y="238" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="258" y="254" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="258" y="270" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="258" y="286" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="258" y="302" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="258" y="318" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="258" y="334" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="258" y="350" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="258" y="366" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="258" y="382" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="258" y="398" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="258" y="414" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="258" y="430" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="258" y="446" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="285" y="-3" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="285" y="13" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="285" y="29" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="285" y="45" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="285" y="61" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="285" y="77" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="285" y="93" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="285" y="109" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="285" y="125" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="285" y="141" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="285" y="157" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="285" y="173" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="285" y="189" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="285" y="205" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="285" y="221" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="285" y="237" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="285" y="253" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="285" y="269" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="285" y="285" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="285" y="301" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="285" y="317" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="285" y="333" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="285" y="349" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="285" y="365" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="285" y="381" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="285" y="397" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="285" y="413" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="285" y="429" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="285" y="445" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="312" y="12" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="312" y="28" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="312" y="44" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="312" y="60" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="312" y="76" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="312" y="92" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="312" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="312" y="124" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="312" y="140" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="312" y="156" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="312" y="172" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="312" y="188" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="312" y="204" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="312" y="220" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="312" y="236" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="312" y="252" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="312" y="268" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="312" y="284" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="312" y="300" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="312" y="316" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="312" y="332" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="312" y="348" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="312" y="364" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="312" y="380" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="312" y="396" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="312" y="412" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="312" y="428" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="312" y="444" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="312" y="460" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="339" y="-3" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="339" y="13" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="339" y="29" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="339" y="45" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="339" y="61" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="339" y="77" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="339" y="93" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="339" y="109" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="339" y="125" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="339" y="141" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="339" y="157" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="339" y="173" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="339" y="189" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="339" y="205" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="339" y="221" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="339" y="237" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="339" y="253" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="339" y="269" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="339" y="285" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="339" y="301" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="339" y="317" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="339" y="333" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="339" y="349" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="339" y="365" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="339" y="381" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="339" y="397" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="339" y="413" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="339" y="429" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="339" y="445" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="366" y="-1" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="366" y="15" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="366" y="31" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="366" y="47" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="366" y="63" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="366" y="79" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="366" y="95" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="366" y="111" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="366" y="127" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="366" y="143" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="366" y="159" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="366" y="175" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="366" y="191" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="366" y="207" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="366" y="223" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="366" y="239" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="366" y="255" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="366" y="271" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="366" y="287" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="366" y="303" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="366" y="319" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="366" y="335" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="366" y="351" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="366" y="367" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="366" y="383" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="366" y="399" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="366" y="415" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="366" y="431" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="366" y="447" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="393" y="5" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="393" y="21" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="393" y="37" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="393" y="53" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="393" y="69" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="393" y="85" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="393" y="101" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="393" y="117" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="393" y="133" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="393" y="149" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="393" y="165" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="393" y="181" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="393" y="197" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="393" y="213" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="393" y="229" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="393" y="245" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="393" y="261" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="393" y="277" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="393" y="293" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="393" y="309" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="393" y="325" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="393" y="341" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="393" y="357" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="393" y="373" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="393" y="389" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="393" y="405" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="393" y="421" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="393" y="437" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="393" y="453" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="420" y="-2" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="420" y="14" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="420" y="30" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="420" y="46" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="420" y="62" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="420" y="78" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="420" y="94" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="420" y="110" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="420" y="126" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="420" y="142" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="420" y="158" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="420" y="174" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="420" y="190" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="420" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="420" y="222" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="420" y="238" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="420" y="254" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="420" y="270" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="420" y="286" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="420" y="302" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="420" y="318" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="420" y="334" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="420" y="350" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="420" y="366" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="420" y="382" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="420" y="398" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="420" y="414" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="420" y="430" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="420" y="446" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="447" y="5" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="447" y="21" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="447" y="37" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="447" y="53" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="447" y="69" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="447" y="85" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="447" y="101" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="447" y="117" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="447" y="133" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="447" y="149" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="447" y="165" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="447" y="181" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="447" y="197" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="447" y="213" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="447" y="229" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="447" y="245" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="447" y="261" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="447" y="277" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="447" y="293" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="447" y="309" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="447" y="325" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="447" y="341" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="447" y="357" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="447" y="373" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="447" y="389" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="447" y="405" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="447" y="421" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="447" y="437" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="447" y="453" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="474" y="7" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="474" y="23" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="474" y="39" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="474" y="55" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="474" y="71" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="474" y="87" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="474" y="103" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="474" y="119" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="474" y="135" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="474" y="151" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="474" y="167" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="474" y="183" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="474" y="199" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="474" y="215" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="474" y="231" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="474" y="247" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="474" y="263" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="474" y="279" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="474" y="295" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="474" y="311" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="474" y="327" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="474" y="343" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="474" y="359" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="474" y="375" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="474" y="391" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="474" y="407" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="474" y="423" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="474" y="439" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="474" y="455" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="501" y="-2" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="501" y="14" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="501" y="30" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="501" y="46" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="501" y="62" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="501" y="78" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="501" y="94" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="501" y="110" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="501" y="126" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="501" y="142" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="501" y="158" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="501" y="174" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="501" y="190" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="501" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="501" y="222" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="501" y="238" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="501" y="254" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="501" y="270" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="501" y="286" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="501" y="302" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="501" y="318" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="501" y="334" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="501" y="350" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="501" y="366" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="501" y="382" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="501" y="398" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="501" y="414" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="501" y="430" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="501" y="446" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="528" y="4" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="528" y="20" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="528" y="36" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="528" y="52" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="528" y="68" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="528" y="84" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="528" y="100" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="528" y="116" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="528" y="132" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="528" y="148" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="528" y="164" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="528" y="180" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="528" y="196" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="528" y="212" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="528" y="228" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="528" y="244" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="528" y="260" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="528" y="276" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="528" y="292" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="528" y="308" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="528" y="324" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="528" y="340" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="528" y="356" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="528" y="372" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="528" y="388" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="528" y="404" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="528" y="420" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="528" y="436" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="528" y="452" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="555" y="6" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="555" y="22" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="555" y="38" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="555" y="54" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="555" y="70" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="555" y="86" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="555" y="102" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="555" y="118" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="555" y="134" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="555" y="150" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="555" y="166" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="555" y="182" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="555" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="555" y="214" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="555" y="230" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="555" y="246" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="555" y="262" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="555" y="278" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="555" y="294" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="555" y="310" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="555" y="326" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="555" y="342" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="555" y="358" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="555" y="374" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="555" y="390" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="555" y="406" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="555" y="422" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="555" y="438" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="555" y="454" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="582" y="-4" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="582" y="12" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="582" y="28" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="582" y="44" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="582" y="60" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="582" y="76" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="582" y="92" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="582" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="582" y="124" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="582" y="140" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="582" y="156" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="582" y="172" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="582" y="188" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="582" y="204" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="582" y="220" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="582" y="236" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="582" y="252" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="582" y="268" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="582" y="284" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="582" y="300" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="582" y="316" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="582" y="332" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="582" y="348" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="582" y="364" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="582" y="380" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="582" y="396" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="582" y="412" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="582" y="428" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="582" y="444" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="609" y="15" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="609" y="31" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="609" y="47" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="609" y="63" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="609" y="79" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="609" y="95" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="609" y="111" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="609" y="127" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="609" y="143" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="609" y="159" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="609" y="175" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="609" y="191" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="609" y="207" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="609" y="223" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="609" y="239" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="609" y="255" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="609" y="271" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="609" y="287" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="609" y="303" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="609" y="319" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="609" y="335" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="609" y="351" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="609" y="367" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="609" y="383" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="609" y="399" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="609" y="415" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="609" y="431" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="609" y="447" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="609" y="463" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="636" y="12" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="636" y="28" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="636" y="44" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="636" y="60" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="636" y="76" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="636" y="92" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="636" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="636" y="124" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="636" y="140" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="636" y="156" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="636" y="172" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="636" y="188" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="636" y="204" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="636" y="220" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="636" y="236" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="636" y="252" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="636" y="268" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="636" y="284" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="636" y="300" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="636" y="316" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="636" y="332" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="636" y="348" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="636" y="364" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="636" y="380" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="636" y="396" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="636" y="412" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="636" y="428" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="636" y="444" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="636" y="460" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="663" y="9" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="663" y="25" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="663" y="41" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="663" y="57" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="663" y="73" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="663" y="89" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="663" y="105" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="663" y="121" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="663" y="137" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="663" y="153" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="663" y="169" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="663" y="185" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="663" y="201" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="663" y="217" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="663" y="233" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="663" y="249" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="663" y="265" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="663" y="281" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="663" y="297" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="663" y="313" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="663" y="329" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="663" y="345" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="663" y="361" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="663" y="377" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="663" y="393" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="663" y="409" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="663" y="425" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="663" y="441" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="663" y="457" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="690" y="14" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="690" y="30" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="690" y="46" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="690" y="62" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="690" y="78" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="690" y="94" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="690" y="110" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="690" y="126" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="690" y="142" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="690" y="158" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="690" y="174" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="690" y="190" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="690" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="690" y="222" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="690" y="238" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="690" y="254" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="690" y="270" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="690" y="286" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="690" y="302" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="690" y="318" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="690" y="334" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="690" y="350" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="690" y="366" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="690" y="382" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="690" y="398" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="690" y="414" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="690" y="430" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="690" y="446" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="690" y="462" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="717" y="6" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="717" y="22" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="717" y="38" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="717" y="54" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="717" y="70" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="717" y="86" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="717" y="102" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="717" y="118" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="717" y="134" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="717" y="150" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="717" y="166" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="717" y="182" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="717" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="717" y="214" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="717" y="230" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="717" y="246" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="717" y="262" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="717" y="278" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="717" y="294" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="717" y="310" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="717" y="326" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="717" y="342" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="717" y="358" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="717" y="374" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="717" y="390" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="717" y="406" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="717" y="422" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="717" y="438" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="717" y="454" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="744" y="-15" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="744" y="1" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="744" y="17" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="744" y="33" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="744" y="49" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="744" y="65" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="744" y="81" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="744" y="97" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="744" y="113" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="744" y="129" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="744" y="145" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="744" y="161" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="744" y="177" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="744" y="193" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="744" y="209" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="744" y="225" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="744" y="241" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="744" y="257" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="744" y="273" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="744" y="289" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="744" y="305" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="744" y="321" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="744" y="337" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="744" y="353" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="744" y="369" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="744" y="385" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="744" y="401" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="744" y="417" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="744" y="433" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="771" y="0" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="771" y="16" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="771" y="32" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="771" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&gt;</text>
+<text x="771" y="64" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="771" y="80" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="771" y="96" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="771" y="112" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="771" y="128" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">0</text>
+<text x="771" y="144" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="771" y="160" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="771" y="176" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">{</text>
+<text x="771" y="192" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="771" y="208" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="771" y="224" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="771" y="240" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="771" y="256" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="771" y="272" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="771" y="288" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="771" y="304" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="771" y="320" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="771" y="336" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="771" y="352" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="771" y="368" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="771" y="384" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="771" y="400" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&gt;</text>
+<text x="771" y="416" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="771" y="432" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="771" y="448" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="798" y="-10" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="798" y="6" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="798" y="22" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="798" y="38" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="798" y="54" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="798" y="70" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="798" y="86" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="798" y="102" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="798" y="118" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="798" y="134" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="798" y="150" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="798" y="166" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="798" y="182" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">{</text>
+<text x="798" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">0</text>
+<text x="798" y="214" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="798" y="230" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="798" y="246" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="798" y="262" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="798" y="278" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="798" y="294" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="798" y="310" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="798" y="326" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">[</text>
+<text x="798" y="342" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="798" y="358" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="798" y="374" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="798" y="390" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="798" y="406" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="798" y="422" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">1</text>
+<text x="798" y="438" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">{</text>
+<text x="825" y="3" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="825" y="19" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">[</text>
+<text x="825" y="35" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&gt;</text>
+<text x="825" y="51" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">]</text>
+<text x="825" y="67" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">1</text>
+<text x="825" y="83" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">]</text>
+<text x="825" y="99" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="825" y="115" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="825" y="131" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="825" y="147" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">=</text>
+<text x="825" y="163" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="825" y="179" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">/</text>
+<text x="825" y="195" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="825" y="211" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="825" y="227" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="825" y="243" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="825" y="259" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="825" y="275" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="825" y="291" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="825" y="307" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&lt;</text>
+<text x="825" y="323" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">}</text>
+<text x="825" y="339" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="825" y="355" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="825" y="371" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="825" y="387" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="825" y="403" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="825" y="419" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="825" y="435" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="825" y="451" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="852" y="-10" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">}</text>
+<text x="852" y="6" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="852" y="22" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">]</text>
+<text x="852" y="38" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">=</text>
+<text x="852" y="54" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">&lt;</text>
+<text x="852" y="70" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">1</text>
+<text x="852" y="86" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="852" y="102" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">[</text>
+<text x="852" y="118" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">=</text>
+<text x="852" y="134" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="852" y="150" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="852" y="166" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">}</text>
+<text x="852" y="182" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">&lt;</text>
+<text x="852" y="198" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="852" y="214" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
+<text x="852" y="230" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="852" y="246" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">}</text>
+<text x="852" y="262" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">1</text>
+<text x="852" y="278" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">0</text>
+<text x="852" y="294" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">/</text>
+<text x="852" y="310" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">]</text>
+<text x="852" y="326" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.065">/</text>
+<text x="852" y="342" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">{</text>
+<text x="852" y="358" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">/</text>
+<text x="852" y="374" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">&lt;</text>
+<text x="852" y="390" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">&gt;</text>
+<text x="852" y="406" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.09">[</text>
+<text x="852" y="422" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.13">=</text>
+<text x="852" y="438" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#34d399" opacity="0.045">0</text>
 
-  <text x="22" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">Mohamad Fikri</text>
-  <text x="22" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#8b949e">Full-Stack Web &amp; AI Bot Developer</text>
-
-  <line x1="22" y1="134" x2="404" y2="134" stroke="#21262d" stroke-width="1"/>
-
-  <text x="22" y="160" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#c9d1d9">PHP · Laravel · TypeScript · Python · Flask · Groq · Docker</text>
-
-  <!-- Card B: Core Focus (Bottom-Left Bento) -->
-  <rect x="1" y="195" width="272" height="200" rx="12" fill="#11151c" stroke="#21262d" stroke-width="1"/>
-  <text x="20" y="220" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#6e7681">FOCUS</text>
-
-  <text x="20" y="246" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Web Systems</text>
-  <text x="20" y="264" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#8b949e">Laravel · CodeIgniter · Flask · REST</text>
-  <line x1="20" y1="278" x2="253" y2="278" stroke="#1b2028" stroke-width="1"/>
-
-  <text x="20" y="302" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">AI &amp; Bots</text>
-  <text x="20" y="320" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#8b949e">Groq LLM · WhatsApp · Web UI</text>
-  <line x1="20" y1="334" x2="253" y2="334" stroke="#1b2028" stroke-width="1"/>
-
-  <text x="20" y="358" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Cloud &amp; Ops</text>
-  <text x="20" y="376" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#8b949e">Docker · GCP · Azure · Vercel</text>
-
-  <!-- Card C: Index (Bottom-Middle Bento) -->
-  <rect x="285" y="195" width="140" height="200" rx="12" fill="#11151c" stroke="#21262d" stroke-width="1"/>
-  <text x="303" y="220" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#6e7681">INDEX</text>
-
-  <text x="303" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Repositories</text>
-  <text x="407" y="256" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f0f6fc">50</text>
-  <line x1="303" y1="278" x2="407" y2="278" stroke="#1b2028" stroke-width="1"/>
-
-  <text x="303" y="312" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Live apps</text>
-  <text x="407" y="312" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f0f6fc">06</text>
-  <line x1="303" y1="334" x2="407" y2="334" stroke="#1b2028" stroke-width="1"/>
-
-  <text x="303" y="368" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Active since</text>
-  <text x="407" y="368" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f0f6fc">2023</text>
-
-  <!-- Card D: Terminal Pane (Right Full-Height Bento) -->
-  <rect x="437" y="1" width="422" height="394" rx="12" fill="#0a0d12"/>
-  <path d="M 449 1 H 847 Q 859 1 859 13 V 38 H 437 V 13 Q 437 1 449 1 Z" fill="#11151c"/>
-  <line x1="437" y1="38" x2="859" y2="38" stroke="#21262d" stroke-width="1"/>
-  <rect x="437" y="1" width="422" height="394" rx="12" fill="none" stroke="#21262d" stroke-width="1"/>
-
-  <!-- Minimal Tmux/Shell Header -->
-  <circle cx="458" cy="20" r="3.5" fill="#34d399"/>
-  <text x="470" y="24" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e6edf3">zsh</text>
-  <text x="502" y="24" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#6e7681">~/Fikri248</text>
-  <text x="839" y="24" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7681">profile.toml</text>
-
-  <!-- Terminal Body -->
-  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">
-    <text x="456" y="65">
-      <tspan fill="#34d399" font-weight="700">$</tspan>
-      <tspan fill="#f0f6fc"> cat profile.toml</tspan>
-    </text>
-
-    <text x="456" y="92">
-      <tspan fill="#6e7681">name = </tspan>
-      <tspan fill="#e6edf3">"Mohamad Fikri"</tspan>
-    </text>
-    <text x="456" y="113">
-      <tspan fill="#6e7681">handle = </tspan>
-      <tspan fill="#e6edf3">"@Fikri248"</tspan>
-    </text>
-    <text x="456" y="134">
-      <tspan fill="#6e7681">backend = </tspan>
-      <tspan fill="#c9d1d9">["PHP", "Laravel", "Node.js",</tspan>
-    </text>
-    <text x="470" y="153">
-      <tspan fill="#c9d1d9">"Python", "Flask", "Java"]</tspan>
-    </text>
-    <text x="456" y="175">
-      <tspan fill="#6e7681">frontend = </tspan>
-      <tspan fill="#c9d1d9">["TypeScript", "React", "Vite", "Tailwind"]</tspan>
-    </text>
-    <text x="456" y="196">
-      <tspan fill="#6e7681">ai = </tspan>
-      <tspan fill="#c9d1d9">["Groq API", "WhatsApp Bot", "Streamlit"]</tspan>
-    </text>
-    <text x="456" y="217">
-      <tspan fill="#6e7681">cloud = </tspan>
-      <tspan fill="#c9d1d9">["GCP", "Azure", "Vercel", "Railway", "Aiven"]</tspan>
-    </text>
-    <text x="456" y="238">
-      <tspan fill="#6e7681">infra = </tspan>
-      <tspan fill="#c9d1d9">["Docker", "Jenkins", "Git", "Figma"]</tspan>
-    </text>
-
-    <text x="456" y="276">
-      <tspan fill="#34d399" font-weight="700">$</tspan>
-      <tspan fill="#f0f6fc"> git status -sb</tspan>
-    </text>
-    <text x="456" y="300" fill="#6e7681">## main...origin/main</text>
-    <text x="456" y="324">
-      <tspan fill="#34d399"> M</tspan><tspan fill="#8b949e"> web-apps/</tspan>
-      <tspan fill="#34d399">  M</tspan><tspan fill="#8b949e"> ai-bots/</tspan>
-      <tspan fill="#34d399">  M</tspan><tspan fill="#8b949e"> rest-apis/</tspan>
-    </text>
-
-    <text x="456" y="364" fill="#34d399" font-weight="700">$</text>
-    <rect x="470" y="352" width="7.5" height="14" rx="1" fill="#e6edf3">
-      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
-    </rect>
-  </g>
+<!-- Glass is drawn locally; no backdrop-filter or external resources. -->
+<rect x="24" y="24" width="812" height="314" rx="14" fill="url(#glass)" stroke="url(#rim)"/>
+<path d="M40 25 H820" stroke="#f1f8f6" stroke-opacity="0.2"/>
+<g font-family="'Segoe UI', Arial, sans-serif">
+  <text x="48" y="60" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#afc6c1">~/Fikri248</text>
+  <circle cx="336" cy="55" r="3" fill="#34d399"/>
+  <text x="348" y="59" font-size="11" fill="#afc6c1">Surabaya, ID</text>
+  <text x="46" y="124" font-size="49" letter-spacing="-2" font-weight="750" fill="#f1f8f6">Mohamad</text>
+  <text x="46" y="175" font-size="49" letter-spacing="-2" font-weight="750" fill="#f1f8f6">Fikri<tspan fill="#34d399">.</tspan></text>
+  <text x="48" y="210" font-size="16" font-weight="600" fill="#f1f8f6">Full-Stack Web &amp; AI Bot Developer</text>
+  <text x="48" y="241" font-size="13" fill="#afc6c1">Web applications. Conversational AI.</text>
+  <text x="48" y="261" font-size="13" fill="#afc6c1">From backend logic to deployed interfaces.</text>
+  <path d="M48 282 H404" stroke="#42665d" stroke-opacity="0.65"/>
+  <text x="48" y="308" font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#afc6c1">Laravel / TypeScript / Python / Groq</text>
+</g>
+<!-- Inset terminal with its own translucent surface. -->
+<rect x="438" y="42" width="380" height="278" rx="9" fill="#081712" fill-opacity="0.86" stroke="#42665d" stroke-opacity="0.6"/>
+<path d="M439 77 H817" stroke="#42665d" stroke-opacity="0.6"/>
+<g font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#afc6c1">
+  <circle cx="456" cy="60" r="3" fill="#34d399"/>
+  <text x="468" y="64" fill="#f1f8f6">zsh</text>
+  <text x="800" y="64" text-anchor="end">profile.toml</text>
+  <text x="456" y="105"><tspan fill="#34d399">$</tspan><tspan fill="#f1f8f6"> cat profile.toml</tspan></text>
+  <text x="456" y="136">[developer]</text>
+  <text x="456" y="159">focus = <tspan fill="#f1f8f6">"Web systems &amp; AI bots"</tspan></text>
+  <text x="456" y="182">backend = <tspan fill="#f1f8f6">["Laravel", "Flask"]</tspan></text>
+  <text x="456" y="205">ai = <tspan fill="#f1f8f6">["Groq API", "WhatsApp"]</tspan></text>
+  <text x="456" y="228">deploy = <tspan fill="#f1f8f6">["Docker", "Vercel"]</tspan></text>
+  <text x="456" y="265"><tspan fill="#34d399">$</tspan><tspan fill="#f1f8f6"> ls work/</tspan></text>
+  <text x="456" y="292" fill="#34d399">web-apps/  ai-bots/  rest-apis/</text>
+  <rect x="668" y="281" width="6" height="13" fill="#34d399" opacity="0.65"/>
+</g>
+<!-- One brutalist accent: a flat label with a hard offset shadow. -->
+<rect x="30" y="362" width="806" height="46" fill="#000000"/>
+<rect x="24" y="356" width="806" height="46" fill="#34d399" stroke="#020806" stroke-width="2"/>
+<g font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#05251a">
+  <text x="44" y="384">Web systems</text>
+  <path d="M280 368 V390 M552 368 V390" stroke="#05251a" stroke-opacity="0.4"/>
+  <text x="306" y="384">AI &amp; bots</text>
+  <text x="578" y="384">Cloud &amp; deployment</text>
+</g>
+</g>
+<rect x="1" y="1" width="858" height="428" rx="18" fill="none" stroke="#42665d" stroke-opacity="0.55"/>
 </svg>
