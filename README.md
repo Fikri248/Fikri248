@@ -60,17 +60,6 @@
   </a>
 </p>
 
-<p align="right">
-  <sub>
-    Live deployments:&nbsp;
-    <a href="https://sscbot-ta.vercel.app">sscbot-ta ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://moviebot-xi-black.vercel.app">moviebot ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://chatbot-groq-ruby.vercel.app">chatbot-groq ↗</a>
-  </sub>
-</p>
-
 <details>
 <summary><strong>More projects</strong> &nbsp;·&nbsp; 5 additional repositories</summary>
 <br/>
@@ -133,15 +122,17 @@
 ### Experience & Credentials
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/experience-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/experience-light.svg" />
-    <img src="./assets/credentials/experience-dark.svg" alt="Experience and Education — MBKM Internal IEBI Research Group, Telkom University Surabaya" width="100%" />
-  </picture>
+  <a href="./assets/certificates/mbkm-iebi-telkom.jpg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/experience-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/experience-light.svg" />
+      <img src="./assets/credentials/experience-dark.svg" alt="Experience and Education — MBKM Internal IEBI Research Group, Telkom University Surabaya — View certificate" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.credly.com/badges/91208167-023c-4374-b2c2-a9adf52982ae">
+  <a href="./assets/certificates/ibm-genai-in-action.png">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ibm-genai-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ibm-genai-light.svg" />
@@ -149,7 +140,7 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://www.credly.com/badges/a0d53d5b-833b-44a8-a983-a7cd9177d371">
+  <a href="./assets/certificates/ibm-web-dev-fundamentals.png">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials/cert-ibm-web-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/credentials/cert-ibm-web-light.svg" />
@@ -174,21 +165,6 @@
       <img src="./assets/credentials/cert-gcp-genai-dark.svg" alt="Google Cloud and Simplilearn SkillUp — Introduction to Generative AI Studio" width="49%" />
     </picture>
   </a>
-</p>
-
-<p align="right">
-  <sub>
-    Certificates:&nbsp;
-    <a href="./assets/certificates/mbkm-iebi-telkom.jpg">MBKM IEBI ↗</a>
-    &nbsp;·&nbsp;
-    <a href="./assets/certificates/ms-ai900.png">AI-900 ↗</a>
-    &nbsp;·&nbsp;
-    <a href="./assets/certificates/gcp-genai-studio.png">GCP GenAI ↗</a>
-    &nbsp;·&nbsp;
-    <a href="./assets/certificates/ibm-genai-in-action.png">IBM GenAI ↗</a>
-    &nbsp;·&nbsp;
-    <a href="./assets/certificates/ibm-web-dev-fundamentals.png">IBM Web Dev ↗</a>
-  </sub>
 </p>
 
 <details>
