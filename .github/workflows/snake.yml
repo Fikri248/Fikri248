@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - uses: actions/checkout@v6
+
       - name: Generate GitHub Contributions Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,6 +27,22 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Wrap snake in Matrix Glass Terminal
+        run: |
+          python3 scripts/generate_footer.py --snake dist/github-contribution-grid-snake.svg --output assets/footer
+          cp assets/footer/contribution-terminal-*.svg dist/
+
+      - name: Update local README terminal artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/footer/contribution-terminal-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Contribution Terminal animation"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

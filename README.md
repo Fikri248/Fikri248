@@ -382,27 +382,36 @@
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fikri248/Fikri248/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fikri248/Fikri248/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Fikri248/Fikri248/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/contribution-terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer/contribution-terminal-light.svg" />
+  <img src="./assets/footer/contribution-terminal-dark.svg" alt="Contribution trail — emerald–teal snake moving through the GitHub contribution calendar" width="860" />
 </picture>
 
 </div>
 
----
+<div align="center">
 
-<p align="center">
-  <sub>
-    Open for collaboration · Remote / Hybrid / Onsite · Surabaya, Indonesia
-    <br/>
-    <a href="mailto:fikriisfahani12@gmail.com">Email</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Fikri248">GitHub</a>
-    <!--
-    &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
-    &nbsp;·&nbsp;
-    <a href="https://your-portfolio.vercel.app">Portfolio</a>
-    -->
-  </sub>
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/footer/contact-mobile-dark.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/footer/contact-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/contact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer/contact-light.svg" />
+  <img src="./assets/footer/contact-dark.svg" alt="Open for collaboration. Have something in mind? Let's build it together. Surabaya, Indonesia — Remote / Hybrid / Onsite" width="860" />
+</picture>
+
+<a href="mailto:fikriisfahani12@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/email-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer/email-light.svg" />
+    <img src="./assets/footer/email-dark.svg" alt="Email me" width="210" />
+  </picture>
+</a>
+<a href="https://github.com/Fikri248">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer/github-light.svg" />
+    <img src="./assets/footer/github-dark.svg" alt="Explore GitHub" width="210" />
+  </picture>
+</a>
+
+</div>
