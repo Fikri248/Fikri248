@@ -362,23 +362,24 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Fikri248&show_icons=true&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&icon_color=34d399&text_color=8b949e&border_radius=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Fikri248&show_icons=true&bg_color=ffffff&border_color=d0d7de&title_color=0f172a&icon_color=059669&text_color=57606a&border_radius=10" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fikri248&show_icons=true&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&icon_color=34d399&text_color=8b949e&border_radius=10" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/stats-light.svg" />
+  <img src="./assets/activity/stats-dark.svg" alt="GitHub Stats — public repositories, active days over the trailing 365 UTC days, and detected languages" width="422" />
 </picture>
-&nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Fikri248&layout=compact&langs_count=6&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&text_color=8b949e&border_radius=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Fikri248&layout=compact&langs_count=6&bg_color=ffffff&border_color=d0d7de&title_color=0f172a&text_color=57606a&border_radius=10" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fikri248&layout=compact&langs_count=6&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&text_color=8b949e&border_radius=10" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/languages-light.svg" />
+  <img src="./assets/activity/languages-dark.svg" alt="Top Languages — code byte shares across owned public repositories, excluding forks" width="422" />
 </picture>
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Fikri248&background=0d1117&border=21262d&stroke=21262d&ring=34d399&fire=34d399&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=34d399&sideLabels=8b949e&dates=6e7681&border_radius=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Fikri248&background=ffffff&border=d0d7de&stroke=d0d7de&ring=059669&fire=059669&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=059669&sideLabels=57606a&dates=656d76&border_radius=10" />
-  <img src="https://streak-stats.demolab.com?user=Fikri248&background=0d1117&border=21262d&stroke=21262d&ring=34d399&fire=34d399&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=34d399&sideLabels=8b949e&dates=6e7681&border_radius=10" alt="GitHub Streak" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity/streak-mobile-dark.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity/streak-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/streak-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/streak-light.svg" />
+  <img src="./assets/activity/streak-dark.svg" alt="Contribution Pulse — contributions, current streak, and longest streak within the trailing 365 UTC days" width="860" />
 </picture>
 
 <br/><br/>

@@ -1,0 +1,46 @@
+name: Update Matrix Pulse Activity
+
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate_activity.py
+      - scripts/test_activity.py
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: matrix-pulse-activity
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Test Activity calculations and SVG rendering
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Generate public Activity snapshot
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_activity.py --username "$PROFILE_USERNAME"
+      - name: Commit updated SVGs and data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Refresh Matrix Pulse Activity snapshot"
+          git pull --rebase origin main
+          git push origin HEAD:main
