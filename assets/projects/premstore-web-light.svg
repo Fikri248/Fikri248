@@ -1,15 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 168" width="422" height="168" role="img" aria-label="premstore-web">
-  <rect x="1" y="1" width="420" height="166" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <rect x="20" y="18" width="32" height="32" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <g transform="translate(27, 25) scale(0.75)">
-    <path fill="none" stroke="#24292f" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007M8.625 10.5a.375.375 0 1 1-.75 0a.375.375 0 0 1 .75 0m7.5 0a.375.375 0 1 1-.75 0a.375.375 0 0 1 .75 0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="208" viewBox="0 0 422 208" role="img" aria-label="premstore-web">
+<defs>
+<clipPath id="canvas"><rect x="1" y="1" width="420" height="206" rx="14"/></clipPath>
+<radialGradient id="halo"><stop stop-color="#059669" stop-opacity=".3"/><stop offset="1" stop-color="#059669" stop-opacity="0"/></radialGradient>
+<radialGradient id="teal"><stop stop-color="#0d9488" stop-opacity=".24"/><stop offset="1" stop-color="#0d9488" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#ffffff" stop-opacity=".94"/><stop offset="1" stop-color="#ffffff" stop-opacity=".74"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#059669" stop-opacity=".7"/><stop offset=".45" stop-color="#9fbdb2" stop-opacity=".35"/><stop offset="1" stop-color="#0d9488" stop-opacity=".6"/></linearGradient>
+</defs>
+<g clip-path="url(#canvas)"><rect width="422" height="208" fill="#edf5f1"/><ellipse cx="189.9" cy="15" rx="316.5" ry="208" fill="url(#halo)"/><ellipse cx="422" cy="208" rx="295.4" ry="208" fill="url(#teal)"/>
+<text aria-hidden="true" x="8" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">/</text>
+<text aria-hidden="true" x="8" y="28" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">=</text>
+<text aria-hidden="true" x="8" y="44" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">}</text>
+<text aria-hidden="true" x="8" y="60" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">=</text>
+<text aria-hidden="true" x="8" y="76" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">1</text>
+<text aria-hidden="true" x="8" y="92" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">[</text>
+<text aria-hidden="true" x="8" y="108" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">=</text>
+<text aria-hidden="true" x="8" y="124" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">]</text>
+<text aria-hidden="true" x="8" y="140" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">/</text>
+<text aria-hidden="true" x="8" y="156" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">=</text>
+<text aria-hidden="true" x="8" y="172" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">[</text>
+<text aria-hidden="true" x="8" y="188" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">=</text>
+<text aria-hidden="true" x="8" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">=</text>
+<text aria-hidden="true" x="30" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">{</text>
+<text aria-hidden="true" x="30" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">[</text>
+<text aria-hidden="true" x="52" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">=</text>
+<text aria-hidden="true" x="52" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">}</text>
+<text aria-hidden="true" x="74" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">[</text>
+<text aria-hidden="true" x="74" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">{</text>
+<text aria-hidden="true" x="96" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">}</text>
+<text aria-hidden="true" x="96" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">/</text>
+<text aria-hidden="true" x="118" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">0</text>
+<text aria-hidden="true" x="118" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">{</text>
+<text aria-hidden="true" x="140" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">}</text>
+<text aria-hidden="true" x="140" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">0</text>
+<text aria-hidden="true" x="162" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">{</text>
+<text aria-hidden="true" x="162" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">[</text>
+<text aria-hidden="true" x="184" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">]</text>
+<text aria-hidden="true" x="184" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">}</text>
+<text aria-hidden="true" x="206" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">=</text>
+<text aria-hidden="true" x="206" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">/</text>
+<text aria-hidden="true" x="228" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">{</text>
+<text aria-hidden="true" x="228" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">1</text>
+<text aria-hidden="true" x="250" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">0</text>
+<text aria-hidden="true" x="250" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">1</text>
+<text aria-hidden="true" x="272" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">{</text>
+<text aria-hidden="true" x="272" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">/</text>
+<text aria-hidden="true" x="294" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">]</text>
+<text aria-hidden="true" x="294" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">]</text>
+<text aria-hidden="true" x="316" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">0</text>
+<text aria-hidden="true" x="316" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">}</text>
+<text aria-hidden="true" x="338" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">/</text>
+<text aria-hidden="true" x="338" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">}</text>
+<text aria-hidden="true" x="360" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">=</text>
+<text aria-hidden="true" x="360" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">}</text>
+<text aria-hidden="true" x="382" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">1</text>
+<text aria-hidden="true" x="382" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">[</text>
+<text aria-hidden="true" x="404" y="12" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">0</text>
+<text aria-hidden="true" x="404" y="28" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">]</text>
+<text aria-hidden="true" x="404" y="44" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">]</text>
+<text aria-hidden="true" x="404" y="60" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">}</text>
+<text aria-hidden="true" x="404" y="76" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">[</text>
+<text aria-hidden="true" x="404" y="92" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">/</text>
+<text aria-hidden="true" x="404" y="108" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.24">/</text>
+<text aria-hidden="true" x="404" y="124" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">]</text>
+<text aria-hidden="true" x="404" y="140" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">]</text>
+<text aria-hidden="true" x="404" y="156" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">=</text>
+<text aria-hidden="true" x="404" y="172" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">=</text>
+<text aria-hidden="true" x="404" y="188" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.18">}</text>
+<text aria-hidden="true" x="404" y="204" font-family="Consolas, monospace" font-size="9" fill="#059669" opacity="0.12">0</text>
+<rect x="12" y="12" width="398" height="142" rx="10" fill="url(#glass)" stroke="url(#rim)"/>
+<rect x="16" y="170" width="394" height="28" fill="#183d30"/><rect x="12" y="166" width="394" height="28" fill="#059669" stroke="#183d30" stroke-width="1.5"/>
+</g>
+<g transform="translate(8 8) scale(.97)"><rect xmlns="http://www.w3.org/2000/svg" x="20" y="18" width="32" height="32" rx="4" fill="#edf5f1" stroke="#9fbdb2" stroke-width="1" />
+
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(27, 25) scale(0.75)">
+    <path fill="none" stroke="#102b24" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007M8.625 10.5a.375.375 0 1 1-.75 0a.375.375 0 0 1 .75 0m7.5 0a.375.375 0 1 1-.75 0a.375.375 0 0 1 .75 0" />
   </g>
-  <text x="64" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#0f172a">premstore-web</text>
-  <rect x="350" y="22" width="52" height="24" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="376" y="38" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#57606a">WEB</text>
-  <text x="20" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Digital storefront web app built with Laravel,</text>
-  <text x="20" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Blade templates, and Vite asset bundling.</text>
-  <line x1="20" y1="124" x2="402" y2="124" stroke="#e5e9ee" stroke-width="1"/>
-  <text x="20" y="147" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#24292f">PHP · Laravel · Vite</text>
-  <text x="402" y="147" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#656d76">Fikri248/premstore-web ↗&#xFE0E;</text>
-</svg>
+
+<text xmlns="http://www.w3.org/2000/svg" x="64" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#102b24">premstore-web</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="350" y="22" width="52" height="24" rx="4" fill="#edf5f1" stroke="#9fbdb2" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" x="376" y="38" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#45645b">WEB</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="20" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#45645b">Digital storefront web app built with Laravel,</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="20" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#45645b">Blade templates, and Vite asset bundling.</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="20" y="132" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#45645b">PHP · Laravel · Vite</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="387.0" y="181" text-anchor="end" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#ffffff">Fikri248/premstore-web</text>
+
+<g transform="translate(393.0 172.0) scale(.48)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5 16.5 7.5m0 0h-9m9 0v9"/></g></g><rect x="1" y="1" width="420" height="206" rx="14" fill="none" stroke="#9fbdb2" stroke-opacity=".55"/></svg>
