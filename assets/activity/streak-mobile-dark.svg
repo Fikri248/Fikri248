@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="422" height="474" viewBox="0 0 422 474" role="img" aria-labelledby="title desc">
 <title id="title">Contribution Pulse — Matrix Pulse</title>
-<desc id="desc">. Snapshot 2026-12-04 20:12 UTC. Decorative segmented rings are not progress gauges. Scanline and pulse are decorative; values do not animate.</desc>
+<desc id="desc">. Snapshot 2026-12-04 20:34 UTC. Decorative segmented rings are not progress gauges. Scanline and pulse are decorative; values do not animate.</desc>
 <defs>
  <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#132822" stop-opacity=".98"/><stop offset="1" stop-color="#132822" stop-opacity=".88"/></linearGradient>
  <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#34d399" stop-opacity=".8"/><stop offset=".5" stop-color="#42665d" stop-opacity=".4"/><stop offset="1" stop-color="#14b8a6" stop-opacity=".8"/></linearGradient>

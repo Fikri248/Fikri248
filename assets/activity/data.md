@@ -1,6 +1,6 @@
 # Activity snapshot
 
-Snapshot 2026-12-04 20:12 UTC
+Snapshot 2026-12-04 20:34 UTC
 
 Public GitHub data. Contributions and streaks cover the trailing 365 UTC dates, not lifetime totals. A zero today keeps yesterday's streak until the UTC day ends. Longest streak is limited to this window.
 
@@ -20,14 +20,14 @@ Owned public repositories, excluding forks. Bytes describe repository code, not 
 
 | Language | Bytes | Share |
 | --- | ---: | ---: |
-| PHP | 2,551,732 | 41.28% |
-| Blade | 1,597,156 | 25.83% |
-| TypeScript | 705,905 | 11.42% |
-| CSS | 450,023 | 7.28% |
-| HTML | 407,715 | 6.59% |
+| PHP | 2,551,732 | 41.24% |
+| Blade | 1,597,156 | 25.81% |
+| TypeScript | 705,905 | 11.41% |
+| CSS | 450,023 | 7.27% |
+| HTML | 412,894 | 6.67% |
 | JavaScript | 321,507 | 5.20% |
 | Python | 79,658 | 1.29% |
-| Jupyter Notebook | 59,696 | 0.97% |
+| Jupyter Notebook | 59,696 | 0.96% |
 | SCSS | 4,580 | 0.07% |
 | Dockerfile | 2,931 | 0.05% |
 | Shell | 1,332 | 0.02% |
