@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="59" height="20" viewBox="0 0 59 20" role="img" aria-label="Azure">
-  <title>Azure</title>
-  <g shape-rendering="crispEdges">
-    <rect width="59" height="20" fill="#161b22"/>
-  </g>
-  <g transform="translate(5, 3) scale(0.875)">
-    <path fill="#c9d1d9" fill-rule="evenodd" clip-rule="evenodd" d="m15.37 13.68l-4-12a1 1 0 0 0-1-.68H5.63a1 1 0 0 0-.95.68l-4.05 12a1 1 0 0 0 1 1.32h2.93a1 1 0 0 0 .94-.68l.61-1.78l3 2.27a1 1 0 0 0 .6.19h4.68a1 1 0 0 0 .98-1.32m-5.62.66a.32.32 0 0 1-.2-.07L3.9 10.08l-.09-.07h3l.08-.21l1-2.53l2.24 6.63a.34.34 0 0 1-.38.44m4.67 0H10.7a1 1 0 0 0 0-.66l-4.05-12h3.72a.34.34 0 0 1 .32.23l4.05 12a.34.34 0 0 1-.32.43"/>
-  </g>
-  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
-    <text x="385" y="140" textLength="310" transform="scale(.1)">Azure</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="86.154" height="32" viewBox="0 0 70 26" role="img" aria-label="Azure">
+<title>Azure</title>
+<defs><linearGradient id="badge-surface" x2="0" y2="1"><stop stop-color="#19372d"/><stop offset="1" stop-color="#10251f"/></linearGradient></defs>
+<rect x=".5" y=".5" width="69" height="25" rx="5" fill="url(#badge-surface)" stroke="#31594e"/>
+<svg x="8" y="5" width="16" height="16" viewBox="0 0 128 128" fill="#000000"><defs xmlns="http://www.w3.org/2000/svg"><linearGradient id="azure-original-a" x1="60.919" y1="9.602" x2="18.667" y2="134.423" gradientUnits="userSpaceOnUse"><stop stop-color="#114A8B" /><stop offset="1" stop-color="#0669BC" /></linearGradient><linearGradient id="azure-original-b" x1="74.117" y1="67.772" x2="64.344" y2="71.076" gradientUnits="userSpaceOnUse"><stop stop-opacity=".3" /><stop offset=".071" stop-opacity=".2" /><stop offset=".321" stop-opacity=".1" /><stop offset=".623" stop-opacity=".05" /><stop offset="1" stop-opacity="0" /></linearGradient><linearGradient id="azure-original-c" x1="68.742" y1="5.961" x2="115.122" y2="129.525" gradientUnits="userSpaceOnUse"><stop stop-color="#3CCBF4" /><stop offset="1" stop-color="#2892DF" /></linearGradient></defs><path xmlns="http://www.w3.org/2000/svg" d="M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z" fill="url(#azure-original-a)" transform="translate(.587 4.468) scale(.91904)" /><path xmlns="http://www.w3.org/2000/svg" d="M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z" fill="#0078d4" /><path xmlns="http://www.w3.org/2000/svg" d="M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z" fill="url(#azure-original-b)" transform="translate(.587 4.468) scale(.91904)" /><path xmlns="http://www.w3.org/2000/svg" d="M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z" fill="url(#azure-original-c)" transform="translate(.587 4.468) scale(.91904)" /></svg>
+<text x="30" y="17.2" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#f1f8f6">Azure</text>
 </svg>

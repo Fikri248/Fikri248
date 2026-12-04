@@ -202,158 +202,158 @@
 ### Stack
 
 <p>
-  <sub><strong>BACKEND</strong></sub><br/>
+  <sub><strong>Backend</strong></sub><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-PHP-161b22?style=flat-square&logo=php&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-PHP-eaeef2?style=flat-square&logo=php&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-PHP-161b22?style=flat-square&logo=php&logoColor=c9d1d9" alt="PHP" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/php-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/php-light.svg" />
+    <img src="./assets/badges/php-dark.svg" alt="PHP" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Laravel-161b22?style=flat-square&logo=laravel&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Laravel-eaeef2?style=flat-square&logo=laravel&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Laravel-161b22?style=flat-square&logo=laravel&logoColor=c9d1d9" alt="Laravel" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/laravel-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/laravel-light.svg" />
+    <img src="./assets/badges/laravel-dark.svg" alt="Laravel" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-CodeIgniter-161b22?style=flat-square&logo=codeigniter&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-CodeIgniter-eaeef2?style=flat-square&logo=codeigniter&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-CodeIgniter-161b22?style=flat-square&logo=codeigniter&logoColor=c9d1d9" alt="CodeIgniter" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/codeigniter-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/codeigniter-light.svg" />
+    <img src="./assets/badges/codeigniter-dark.svg" alt="CodeIgniter" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Node.js-eaeef2?style=flat-square&logo=nodedotjs&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=c9d1d9" alt="Node.js" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/nodejs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/nodejs-light.svg" />
+    <img src="./assets/badges/nodejs-dark.svg" alt="Node.js" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Python-eaeef2?style=flat-square&logo=python&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" alt="Python" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/python-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/python-light.svg" />
+    <img src="./assets/badges/python-dark.svg" alt="Python" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Flask-161b22?style=flat-square&logo=flask&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Flask-eaeef2?style=flat-square&logo=flask&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Flask-161b22?style=flat-square&logo=flask&logoColor=c9d1d9" alt="Flask" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/flask-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/flask-light.svg" />
+    <img src="./assets/badges/flask-dark.svg" alt="Flask" height="32" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/java-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/badges/java-light.svg" />
-    <img src="./assets/badges/java-dark.svg" alt="Java" />
+    <img src="./assets/badges/java-dark.svg" alt="Java" height="32" />
   </picture>
 </p>
 
 <p>
-  <sub><strong>FRONTEND</strong></sub><br/>
+  <sub><strong>Frontend</strong></sub><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-HTML5-161b22?style=flat-square&logo=html5&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-HTML5-eaeef2?style=flat-square&logo=html5&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-HTML5-161b22?style=flat-square&logo=html5&logoColor=c9d1d9" alt="HTML5" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/html5-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/html5-light.svg" />
+    <img src="./assets/badges/html5-dark.svg" alt="HTML5" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-CSS3-eaeef2?style=flat-square&logo=css&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-CSS3-161b22?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS3" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/css3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/css3-light.svg" />
+    <img src="./assets/badges/css3-dark.svg" alt="CSS3" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-TypeScript-eaeef2?style=flat-square&logo=typescript&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/typescript-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/typescript-light.svg" />
+    <img src="./assets/badges/typescript-dark.svg" alt="TypeScript" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-JavaScript-161b22?style=flat-square&logo=javascript&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-JavaScript-eaeef2?style=flat-square&logo=javascript&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-JavaScript-161b22?style=flat-square&logo=javascript&logoColor=c9d1d9" alt="JavaScript" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/javascript-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/javascript-light.svg" />
+    <img src="./assets/badges/javascript-dark.svg" alt="JavaScript" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-React-161b22?style=flat-square&logo=react&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-React-eaeef2?style=flat-square&logo=react&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-React-161b22?style=flat-square&logo=react&logoColor=c9d1d9" alt="React" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/react-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/react-light.svg" />
+    <img src="./assets/badges/react-dark.svg" alt="React" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Vite-161b22?style=flat-square&logo=vite&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Vite-eaeef2?style=flat-square&logo=vite&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Vite-161b22?style=flat-square&logo=vite&logoColor=c9d1d9" alt="Vite" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/vitejs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/vitejs-light.svg" />
+    <img src="./assets/badges/vitejs-dark.svg" alt="Vite" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Tailwind_CSS-eaeef2?style=flat-square&logo=tailwindcss&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=c9d1d9" alt="Tailwind CSS" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/tailwindcss-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/tailwindcss-light.svg" />
+    <img src="./assets/badges/tailwindcss-dark.svg" alt="Tailwind CSS" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Bootstrap-161b22?style=flat-square&logo=bootstrap&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Bootstrap-eaeef2?style=flat-square&logo=bootstrap&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Bootstrap-161b22?style=flat-square&logo=bootstrap&logoColor=c9d1d9" alt="Bootstrap" />
-  </picture>
-</p>
-
-<p>
-  <sub><strong>AI &amp; DATA</strong></sub><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Groq_API-161b22?style=flat-square" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Groq_API-eaeef2?style=flat-square" />
-    <img src="https://img.shields.io/badge/-Groq_API-161b22?style=flat-square" alt="Groq API" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Streamlit-eaeef2?style=flat-square&logo=streamlit&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=c9d1d9" alt="Streamlit" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Jupyter-161b22?style=flat-square&logo=jupyter&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Jupyter-eaeef2?style=flat-square&logo=jupyter&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Jupyter-161b22?style=flat-square&logo=jupyter&logoColor=c9d1d9" alt="Jupyter" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-MySQL-161b22?style=flat-square&logo=mysql&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-MySQL-eaeef2?style=flat-square&logo=mysql&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-MySQL-161b22?style=flat-square&logo=mysql&logoColor=c9d1d9" alt="MySQL" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/bootstrap-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/bootstrap-light.svg" />
+    <img src="./assets/badges/bootstrap-dark.svg" alt="Bootstrap" height="32" />
   </picture>
 </p>
 
 <p>
-  <sub><strong>INFRA &amp; TOOLS</strong></sub><br/>
+  <sub><strong>AI &amp; Data</strong></sub><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Docker-161b22?style=flat-square&logo=docker&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Docker-eaeef2?style=flat-square&logo=docker&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Docker-161b22?style=flat-square&logo=docker&logoColor=c9d1d9" alt="Docker" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/groq-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/groq-light.svg" />
+    <img src="./assets/badges/groq-dark.svg" alt="Groq API" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Jenkins-161b22?style=flat-square&logo=jenkins&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Jenkins-eaeef2?style=flat-square&logo=jenkins&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Jenkins-161b22?style=flat-square&logo=jenkins&logoColor=c9d1d9" alt="Jenkins" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/streamlit-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/streamlit-light.svg" />
+    <img src="./assets/badges/streamlit-dark.svg" alt="Streamlit" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Google_Cloud-161b22?style=flat-square&logo=googlecloud&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Google_Cloud-eaeef2?style=flat-square&logo=googlecloud&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Google_Cloud-161b22?style=flat-square&logo=googlecloud&logoColor=c9d1d9" alt="Google Cloud" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jupyter-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/jupyter-light.svg" />
+    <img src="./assets/badges/jupyter-dark.svg" alt="Jupyter" height="32" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/mysql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/mysql-light.svg" />
+    <img src="./assets/badges/mysql-dark.svg" alt="MySQL" height="32" />
+  </picture>
+</p>
+
+<p>
+  <sub><strong>Infra &amp; Tools</strong></sub><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/docker-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/docker-light.svg" />
+    <img src="./assets/badges/docker-dark.svg" alt="Docker" height="32" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jenkins-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/jenkins-light.svg" />
+    <img src="./assets/badges/jenkins-dark.svg" alt="Jenkins" height="32" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/googlecloud-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/googlecloud-light.svg" />
+    <img src="./assets/badges/googlecloud-dark.svg" alt="Google Cloud" height="32" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/azure-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/badges/azure-light.svg" />
-    <img src="./assets/badges/azure-dark.svg" alt="Microsoft Azure" />
+    <img src="./assets/badges/azure-dark.svg" alt="Microsoft Azure" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Vercel-eaeef2?style=flat-square&logo=vercel&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" alt="Vercel" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/vercel-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/vercel-light.svg" />
+    <img src="./assets/badges/vercel-dark.svg" alt="Vercel" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Railway-161b22?style=flat-square&logo=railway&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Railway-eaeef2?style=flat-square&logo=railway&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Railway-161b22?style=flat-square&logo=railway&logoColor=c9d1d9" alt="Railway" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/railway-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/railway-light.svg" />
+    <img src="./assets/badges/railway-dark.svg" alt="Railway" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Aiven-161b22?style=flat-square" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Aiven-eaeef2?style=flat-square" />
-    <img src="https://img.shields.io/badge/-Aiven-161b22?style=flat-square" alt="Aiven" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/aiven-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/aiven-light.svg" />
+    <img src="./assets/badges/aiven-dark.svg" alt="Aiven" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Git-eaeef2?style=flat-square&logo=git&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" alt="Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/git-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/git-light.svg" />
+    <img src="./assets/badges/git-dark.svg" alt="Git" height="32" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Figma-161b22?style=flat-square&logo=figma&logoColor=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Figma-eaeef2?style=flat-square&logo=figma&logoColor=24292f" />
-    <img src="https://img.shields.io/badge/-Figma-161b22?style=flat-square&logo=figma&logoColor=c9d1d9" alt="Figma" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/figma-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/badges/figma-light.svg" />
+    <img src="./assets/badges/figma-dark.svg" alt="Figma" height="32" />
   </picture>
 </p>
 
