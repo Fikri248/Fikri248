@@ -45,7 +45,7 @@ class ActivityTests(unittest.TestCase):
             with tempfile.TemporaryDirectory() as folder, patch.object(activity, 'OUT', Path(folder)):
                 activity.render(dict(days=self.days, as_of=self.today.isoformat(), updated_at='2026-12-05 00:00 UTC', repositories=0, stars=0, followers=0, languages=languages))
                 files = list(Path(folder).glob('*.svg'))
-                self.assertEqual(len(files), 8)
+                self.assertEqual(len(files), 12)
                 for f in files:
                     svg = ET.parse(f).getroot()
                     self.assertEqual(svg.get('role'), 'img')
@@ -61,6 +61,15 @@ class ActivityTests(unittest.TestCase):
                         self.assertFalse(any('Snapshot' in label for label in labels))
                         values = [el.text for el in svg.iter('{http://www.w3.org/2000/svg}text') if el.get('class') == 'value']
                         self.assertEqual(values, ['0', '0', str(len(languages))])
+                    if f.name.startswith('overview'):
+                        ids = [el.get('id') for el in svg.iter() if el.get('id')]
+                        self.assertEqual(len(ids), len(set(ids)))
+                        panels = svg.findall('{http://www.w3.org/2000/svg}svg')
+                        self.assertEqual(len(panels), 2)
+                        expected = [('0', '0'), ('0', '314')] if '-mobile-' in f.name else [('0', '0'), ('438', '0')]
+                        self.assertEqual([(el.get('x'), el.get('y')) for el in panels], expected)
+                        for effect in ('edge-flow', 'terminal-dot', 'language-bar'):
+                            self.assertIn(effect, source)
                     for el in svg.iter():
                         self.assertNotIn(el.tag.split('}')[-1], ('script', 'foreignObject', 'image'))
 

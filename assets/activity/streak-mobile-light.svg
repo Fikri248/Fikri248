@@ -15,10 +15,16 @@
  .code{font-family:'Cascadia Code',Consolas,monospace;fill:#059669;opacity:.23}
  .matrix{animation:matrix 9s ease-in-out infinite}.scan{animation:scan 10s linear infinite;opacity:0}
  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-in-out infinite}
+ .edge-flow{animation:edge-flow 9s linear infinite;stroke-dasharray:65 1100;stroke-linecap:round}
+ .terminal-dot{animation:terminal-dot 3.6s ease-in-out infinite}.terminal-dot:nth-child(2){animation-delay:.4s}.terminal-dot:nth-child(3){animation-delay:.8s}
+ .language-bar{transform-box:fill-box;transform-origin:left center;animation:bar-enter 1.3s cubic-bezier(.2,.7,.3,1) both}
+ @keyframes edge-flow{to{stroke-dashoffset:-1165}}
+ @keyframes terminal-dot{0%,100%{opacity:.3}50%{opacity:1}}
+ @keyframes bar-enter{from{transform:scaleX(0)}to{transform:scaleX(1)}}
  @keyframes scan{0%,12%{transform:translateY(0);opacity:0}20%{opacity:.5}75%{opacity:.35}90%,100%{transform:translateY(470px);opacity:0}}
  @keyframes pulse{0%,100%{opacity:.18;transform:scale(1)}50%{opacity:.4;transform:scale(1.05)}}
  @keyframes matrix{0%,100%{opacity:.55}50%{opacity:1}}
- @media(prefers-reduced-motion:reduce){.scan,.pulse,.matrix{animation:none}.scan{display:none}}
+ @media(prefers-reduced-motion:reduce){.scan,.pulse,.matrix,.edge-flow,.terminal-dot,.language-bar{animation:none}.scan{display:none}}
 </style>
 <g clip-path="url(#clip)">
  <rect width="422" height="474" fill="#edf5f1"/>
@@ -28,9 +34,10 @@
  <rect x="13" y="13" width="396" height="435" rx="10" fill="url(#grid)"/>
  <path d="M13 57H409" stroke="#9fbdb2" stroke-opacity=".6"/>
  <svg x="27" y="27" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h4l3-8 4 14 3-6h4" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><text x="60" y="43" font-size="19" class="heading" text-anchor="start">Contribution Pulse</text>
- <g fill="#059669" aria-hidden="true"><circle cx="357" cy="35" r="3" opacity=".3"/><circle cx="370" cy="35" r="3" opacity=".55"/><circle cx="383" cy="35" r="3"/></g>
+ <g fill="#059669" aria-hidden="true"><circle class="terminal-dot" cx="357" cy="35" r="3" opacity=".3"/><circle class="terminal-dot" cx="370" cy="35" r="3" opacity=".55"/><circle class="terminal-dot" cx="383" cy="35" r="3"/></g>
 
  <ellipse cx="211" cy="164" rx="155" ry="114" fill="url(#glow)"/><circle class="pulse" cx="211" cy="164" r="77" fill="none" stroke="#059669" stroke-width="10" opacity=".18" aria-hidden="true"/><circle cx="211" cy="164" r="77" fill="none" stroke="#059669" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 10" aria-hidden="true"/><circle cx="211" cy="164" r="64" fill="#edf5f1" fill-opacity=".65" stroke="url(#rim)" stroke-width="3"/><svg x="199" y="117" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2c1 5 6 6 6 12a7 7 0 0 1-14 0c0-3 2-5 4-7 0 3 1 4 2 4 2-2 3-5 2-9Z" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><text x="211" y="186" font-size="54" class="value" text-anchor="middle">5</text><text x="211" y="268" font-size="18" class="heading" text-anchor="middle">Current streak</text><text x="211" y="288" font-size="11" class="muted" text-anchor="middle">Consecutive days</text><rect x="27" y="316" width="177" height="103" rx="9" fill="#edf5f1" fill-opacity=".55" stroke="#9fbdb2" stroke-opacity=".6"/><svg x="41" y="331" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4Zm10 0h6v6h-6ZM4 14h6v6H4Zm10 0h6v6h-6Z" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><text x="76" y="362" font-size="38" class="value" text-anchor="start">431</text><text x="41" y="388" font-size="14" class="" text-anchor="start">Contributions</text><text x="41" y="406" font-size="10" class="muted" text-anchor="start">Trailing 365 days</text><rect x="218" y="316" width="177" height="103" rx="9" fill="#edf5f1" fill-opacity=".55" stroke="#9fbdb2" stroke-opacity=".6"/><svg x="232" y="331" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v6a4 4 0 0 1-8 0V3Zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 1v6m-4 2h8" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><text x="267" y="362" font-size="38" class="value" text-anchor="start">5</text><text x="232" y="388" font-size="14" class="" text-anchor="start">Longest streak</text><text x="232" y="406" font-size="10" class="muted" text-anchor="start">Days within this window</text><text x="211.0" y="438" font-size="11" class="muted" text-anchor="middle">2025-12-05 to 2026-12-04 · UTC</text>
+ <rect class="edge-flow" x="12" y="12" width="398" height="437" rx="11" fill="none" stroke="#059669" stroke-width="2" opacity=".8" aria-hidden="true"/>
  <path class="scan" d="M14 0H408" stroke="url(#scan)" stroke-width="2" aria-hidden="true"/>
  <path d="M12 77V65h12M398 449h12v-12" fill="none" stroke="#059669" stroke-width="2" opacity=".8"/>
  <rect x="18" y="457" width="392" height="11" rx="2" fill="#102b24" opacity=".35"/>

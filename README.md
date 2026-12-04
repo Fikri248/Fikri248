@@ -362,14 +362,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/stats-light.svg" />
-  <img src="./assets/activity/stats-dark.svg" alt="GitHub Stats — public repositories, active days over the trailing 365 UTC days, and detected languages" width="422" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/languages-light.svg" />
-  <img src="./assets/activity/languages-dark.svg" alt="Top Languages — code byte shares across owned public repositories, excluding forks" width="422" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity/overview-mobile-dark.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity/overview-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/overview-light.svg" />
+  <img src="./assets/activity/overview-dark.svg" alt="GitHub Stats and Top Languages — public repos, active days in the trailing 365 UTC days, detected languages, and repository code shares" width="860" />
 </picture>
 
 <br/><br/>

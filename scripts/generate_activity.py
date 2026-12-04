@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import re
+import xml.etree.ElementTree as ET
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -162,10 +163,16 @@ def shell(width, height, title, subtitle, body, theme, stamp):
  .code{{font-family:'Cascadia Code',Consolas,monospace;fill:{p['accent']};opacity:.23}}
  .matrix{{animation:matrix 9s ease-in-out infinite}}.scan{{animation:scan 10s linear infinite;opacity:0}}
  .pulse{{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-in-out infinite}}
+ .edge-flow{{animation:edge-flow 9s linear infinite;stroke-dasharray:65 1100;stroke-linecap:round}}
+ .terminal-dot{{animation:terminal-dot 3.6s ease-in-out infinite}}.terminal-dot:nth-child(2){{animation-delay:.4s}}.terminal-dot:nth-child(3){{animation-delay:.8s}}
+ .language-bar{{transform-box:fill-box;transform-origin:left center;animation:bar-enter 1.3s cubic-bezier(.2,.7,.3,1) both}}
+ @keyframes edge-flow{{to{{stroke-dashoffset:-1165}}}}
+ @keyframes terminal-dot{{0%,100%{{opacity:.3}}50%{{opacity:1}}}}
+ @keyframes bar-enter{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
  @keyframes scan{{0%,12%{{transform:translateY(0);opacity:0}}20%{{opacity:.5}}75%{{opacity:.35}}90%,100%{{transform:translateY({height-4}px);opacity:0}}}}
  @keyframes pulse{{0%,100%{{opacity:.18;transform:scale(1)}}50%{{opacity:.4;transform:scale(1.05)}}}}
  @keyframes matrix{{0%,100%{{opacity:.55}}50%{{opacity:1}}}}
- @media(prefers-reduced-motion:reduce){{.scan,.pulse,.matrix{{animation:none}}.scan{{display:none}}}}
+ @media(prefers-reduced-motion:reduce){{.scan,.pulse,.matrix,.edge-flow,.terminal-dot,.language-bar{{animation:none}}.scan{{display:none}}}}
 </style>
 <g clip-path="url(#clip)">
  <rect width="{width}" height="{height}" fill="{p['bg']}"/>
@@ -175,9 +182,10 @@ def shell(width, height, title, subtitle, body, theme, stamp):
  <rect x="13" y="13" width="{width-26}" height="{height-39}" rx="10" fill="url(#grid)"/>
  <path d="M13 57H{width-13}" stroke="{p['edge']}" stroke-opacity=".6"/>
  {icon(symbol, 27, 27, p['accent'], 22)}{text(60, 43, title, 19, 'heading')}
- <g fill="{p['accent']}" aria-hidden="true"><circle cx="{width-65}" cy="35" r="3" opacity=".3"/><circle cx="{width-52}" cy="35" r="3" opacity=".55"/><circle cx="{width-39}" cy="35" r="3"/></g>
+ <g fill="{p['accent']}" aria-hidden="true"><circle class="terminal-dot" cx="{width-65}" cy="35" r="3" opacity=".3"/><circle class="terminal-dot" cx="{width-52}" cy="35" r="3" opacity=".55"/><circle class="terminal-dot" cx="{width-39}" cy="35" r="3"/></g>
 {subtitle_markup}
  {body}
+ <rect class="edge-flow" x="12" y="12" width="{width-24}" height="{height-37}" rx="11" fill="none" stroke="{p['accent']}" stroke-width="2" opacity=".8" aria-hidden="true"/>
  <path class="scan" d="M14 0H{width-14}" stroke="url(#scan)" stroke-width="2" aria-hidden="true"/>
  <path d="M12 77V65h12M{width-24} {height-25}h12v-12" fill="none" stroke="{p['accent']}" stroke-width="2" opacity=".8"/>
  <rect x="18" y="{height-17}" width="{width-30}" height="11" rx="2" fill="{p['fg']}" opacity=".35"/>
@@ -186,6 +194,29 @@ def shell(width, height, title, subtitle, body, theme, stamp):
 </g>
 <rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="16" fill="none" stroke="{p['edge']}"/>
 </svg>\n'''
+
+
+def combine_overview(theme, mobile=False):
+    """Embed vector panels, not remote images; keep each panel's definition IDs unique."""
+    width, height = (422, 612) if mobile else (860, 298)
+    ns = '{http://www.w3.org/2000/svg}'
+    ET.register_namespace('', ns[1:-1])
+    root = ET.Element(ns + 'svg', {'width': str(width), 'height': str(height),
+        'viewBox': f'0 0 {width} {height}', 'role': 'img', 'aria-labelledby': 'overview-title'})
+    ET.SubElement(root, ns + 'title', {'id': 'overview-title'}).text = 'GitHub Stats and Top Languages — Matrix Pulse'
+    for i, name in enumerate(('stats', 'languages')):
+        source = (OUT / f'{name}-{theme}.svg').read_text(encoding='utf-8')
+        ids = re.findall(r'\bid="([^"]+)"', source)
+        for old in ids:
+            new = name + '-' + old
+            source = source.replace(f'id="{old}"', f'id="{new}"').replace(f'url(#{old})', f'url(#{new})')
+        source = source.replace('aria-labelledby="title desc"', f'aria-labelledby="{name}-title {name}-desc"')
+        panel = ET.fromstring(source)
+        panel.set('x', '0' if mobile else str(i * 438))
+        panel.set('y', str(i * 314) if mobile else '0')
+        root.append(panel)
+    output = ET.tostring(root, encoding='unicode')
+    (OUT / f'overview{"-mobile" if mobile else ""}-{theme}.svg').write_text(output + '\n', encoding='utf-8')
 
 
 def render(data):
@@ -215,10 +246,12 @@ def render(data):
             body += f'<path d="M27 {y+9}H395" stroke="{p["edge"]}" stroke-opacity=".2"/>'
             body += text(28, y, name, 12) + text(394, y, f'{percent:.1f}%', 12, anchor='end')
             body += f'<rect x="157" y="{y-7}" width="176" height="6" rx="3" fill="{p["track"]}"/>'
-            body += f'<rect x="157" y="{y-7}" width="{percent*1.76:.3f}" height="6" rx="3" fill="{p["accent"]}"/>'
+            body += f'<rect class="language-bar" x="157" y="{y-7}" width="{percent*1.76:.3f}" height="6" rx="3" fill="{p["accent"]}"/>'
         if not rows:
             body = text(28, 150, 'No language bytes reported', 14, 'muted')
         (OUT / f'languages-{theme}.svg').write_text(shell(422, 298, 'Top Languages', 'Repository code share by bytes', body, theme, stamp), encoding='utf-8')
+        combine_overview(theme)
+        combine_overview(theme, mobile=True)
         for mobile in (False, True):
             w, h = (422, 474) if mobile else (860, 344)
             cx, cy = (211, 164) if mobile else (430, 157)
@@ -267,7 +300,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     render(data)
     snapshot.write_text(json.dumps(data, indent=2, sort_keys=True) + '\n', encoding='utf-8')
-    print('Generated 8 Matrix Pulse SVGs and accessible data table. ' + data['updated_at'])
+    print('Generated 12 Matrix Pulse SVGs and accessible data table. ' + data['updated_at'])
 
 
 if __name__ == '__main__':

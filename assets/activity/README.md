@@ -2,6 +2,12 @@
 
 Self-contained dark/light SVGs with terminal headers, vector icons, inset metric compartments, Matrix edge texture, slow decorative scanlines, a streak pulse, and a reduced-motion fallback. The segmented streak ring is decorative, not a progress gauge. The README keeps the existing contribution snake below these cards. No JavaScript, fonts, or remote images are embedded in the SVGs.
 
+## Layout and motion
+
+The README loads a single 860px-wide overview SVG containing two 422px vector panels with a 16px gap. This keeps GitHub Stats and Top Languages aligned instead of letting separate inline images wrap. Below 600px, a dedicated 422px-wide overview stacks the same panels. Each embedded panel has namespaced definition IDs.
+
+A moving rim highlight and softly pulsing terminal dots provide recurring decorative motion. Language bars reveal once on load and then retain their true proportions. Reduced motion disables all effects and shows the final bar widths. Numeric values never count up or pulse.
+
 ## Data and scope
 
 - `snapshot.json` stores public GitHub data and the actual UTC fetch timestamp.
