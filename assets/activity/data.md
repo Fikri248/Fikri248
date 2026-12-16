@@ -1,17 +1,17 @@
 # Activity snapshot
 
-Snapshot 2026-12-15 19:33 UTC
+Snapshot 2026-12-16 11:45 UTC
 
 Public GitHub data. Contributions and streaks cover the trailing 365 UTC dates, not lifetime totals. A zero today keeps yesterday's streak until the UTC day ends. Longest streak is limited to this window.
 
 | Metric | Value |
 | --- | ---: |
-| Owned public repositories (no forks) | 50 |
-| Stars on these repositories | 5 |
+| Owned public repositories (no forks) | 47 |
+| Stars on these repositories | 2 |
 | Followers | 5 |
-| Contributions (2025-12-16 to 2026-12-15) | 330 |
+| Contributions (2025-12-17 to 2026-12-16) | 301 |
 | Active days | 76 |
-| Current streak (days) | 0 |
+| Current streak (days) | 1 |
 | Longest streak in window (days) | 6 |
 
 ## Language bytes
@@ -20,15 +20,15 @@ Owned public repositories, excluding forks. Bytes describe repository code, not 
 
 | Language | Bytes | Share |
 | --- | ---: | ---: |
-| PHP | 2,551,732 | 40.90% |
-| Blade | 1,597,156 | 25.60% |
-| TypeScript | 705,905 | 11.32% |
-| CSS | 458,784 | 7.35% |
-| HTML | 420,484 | 6.74% |
-| JavaScript | 324,323 | 5.20% |
-| Python | 111,546 | 1.79% |
-| Jupyter Notebook | 59,696 | 0.96% |
-| SCSS | 4,580 | 0.07% |
+| PHP | 2,551,732 | 43.84% |
+| Blade | 1,597,156 | 27.44% |
+| TypeScript | 705,905 | 12.13% |
+| CSS | 345,143 | 5.93% |
+| JavaScript | 292,585 | 5.03% |
+| HTML | 147,428 | 2.53% |
+| Python | 111,546 | 1.92% |
+| Jupyter Notebook | 59,696 | 1.03% |
+| SCSS | 4,580 | 0.08% |
 | Dockerfile | 2,931 | 0.05% |
 | Shell | 1,332 | 0.02% |
 
@@ -36,7 +36,6 @@ Owned public repositories, excluding forks. Bytes describe repository code, not 
 
 | Date (UTC) | Contributions |
 | --- | ---: |
-| 2025-12-16 | 30 |
 | 2025-12-17 | 0 |
 | 2025-12-18 | 0 |
 | 2025-12-19 | 0 |
@@ -401,3 +400,4 @@ Owned public repositories, excluding forks. Bytes describe repository code, not 
 | 2026-12-13 | 0 |
 | 2026-12-14 | 0 |
 | 2026-12-15 | 0 |
+| 2026-12-16 | 1 |

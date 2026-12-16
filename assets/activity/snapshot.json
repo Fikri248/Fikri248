@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "days": {
     "2025-12-14": 21,
     "2025-12-15": 26,
@@ -367,15 +367,16 @@
     "2026-12-12": 0,
     "2026-12-13": 0,
     "2026-12-14": 0,
-    "2026-12-15": 0
+    "2026-12-15": 0,
+    "2026-12-16": 1
   },
   "followers": 5,
   "languages": {
     "Blade": 1597156,
-    "CSS": 458784,
+    "CSS": 345143,
     "Dockerfile": 2931,
-    "HTML": 420484,
-    "JavaScript": 324323,
+    "HTML": 147428,
+    "JavaScript": 292585,
     "Jupyter Notebook": 59696,
     "PHP": 2551732,
     "Python": 111546,
@@ -383,8 +384,8 @@
     "Shell": 1332,
     "TypeScript": 705905
   },
-  "repositories": 50,
-  "stars": 5,
-  "updated_at": "2026-12-15 19:33 UTC",
+  "repositories": 47,
+  "stars": 2,
+  "updated_at": "2026-12-16 11:45 UTC",
   "username": "Fikri248"
 }
