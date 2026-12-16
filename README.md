@@ -61,7 +61,7 @@
 </p>
 
 <details>
-<summary><strong>More projects</strong> &nbsp;·&nbsp; 5 additional repositories</summary>
+<summary><strong>More projects</strong> &nbsp;·&nbsp; 2 additional repositories</summary>
 <br/>
 
 <p align="center">
@@ -80,41 +80,6 @@
       <img src="./assets/projects/more-apotek-dark.svg" alt="apotek_medicalic" width="100%" />
     </picture>
   </a>
-  <br/>
-  <a href="https://github.com/Fikri248/aichat-business">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/more-aichat-business-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/more-aichat-business-light.svg" />
-      <img src="./assets/projects/more-aichat-business-dark.svg" alt="aichat-business" width="100%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/Fikri248/gapps-pro">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/more-gapps-pro-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/more-gapps-pro-light.svg" />
-      <img src="./assets/projects/more-gapps-pro-dark.svg" alt="gapps-pro" width="100%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/Fikri248/aichat-plus">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/more-aichat-plus-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/more-aichat-plus-light.svg" />
-      <img src="./assets/projects/more-aichat-plus-dark.svg" alt="aichat-plus" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="right">
-  <sub>
-    Live apps:&nbsp;
-    <a href="https://aichat-business.vercel.app">aichat-business ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://gapps-pro.vercel.app">gapps-pro ↗</a>
-    &nbsp;·&nbsp;
-    <a href="https://aichat-subs.vercel.app">aichat-plus ↗</a>
-  </sub>
 </p>
 
 </details>
